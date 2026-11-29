@@ -1225,3 +1225,7 @@ Pages touched: [[framework/microsite-contest-brain.md]], [[log.md]]
 ## 2026-11-25 | ingest | Google Deep Review (Google Research)
 User approved draft. Raw capture `google-deep-review-google-research.md` from portal + Oct 2026 blog. New [[framework/google-deep-review.md]] — four-stage pipeline, access/privacy, limits, local SEO use cases. [[framework/ai-tool-stacks.md]] Document QA subsection + Recommended Resources link. Index updated.
 Pages touched: [[framework/google-deep-review.md]] (new), [[framework/ai-tool-stacks.md]], [[index.md]], [[log.md]]
+
+## 2026-11-29 | ingest | Potential pro bono client: Sedlacik Studio
+Re-checked sedlacik.studio homepage (Squarespace 7.1, title "my gallery", empty meta description, 0 H1s, WebSite-only schema, Gmail contact, no city in visible copy; Montreal only in an event listing). GBP observations carried over from 2026-11-28 session (5.0 from 10 reviews, Photographer, 13 photos, Laval pin, name/phone mismatch) and marked for re-verification. Raw capture + profile + GBP-first recommendations. Trade (free scope for testimonial and case study) to be written into any agreement. Sales status: prospect, nothing agreed.
+Pages touched: [[clients/sedlacik-studio/profile.md]], [[clients/sedlacik-studio/recommendations.md]], [[index.md]], [[log.md]]; raw: `raw/clients/sedlacik-studio/2026-11-29-site-and-gbp-audit.md`

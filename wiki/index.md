@@ -69,6 +69,11 @@ General SEO/local SEO knowledge, not tied to a client.
 - [4-week-plan.md](clients/groupe-nova/4-week-plan.md) — initial fixed-price audit project on the owner's own estimates (40.5h, 2026-10-19): Wk1 audit + broken page + duplicate homepage + titles/meta → Wk2 GBP alignment, alt text, schema, review-request process → Wk3 directories + English URL cleanup + re-crawl → Wk4 keyword research + report; low-priority items (author archives, HSTS, GBP photos/Q&A, image compression, posting plan) parked in ongoing maintenance
 - [monthly-support.md](clients/groupe-nova/monthly-support.md) — draft retainer after the audit, on the owner's estimates sheet ($35/h): $600/month for 3 months (51.2h: homepage Montreal, service pages, forms, GBP catch-up, 6 regional Google Ads landing pages, 5 SEO location pages) then $300/month; Google Ads launch Feb–March 2027 impact, embedded-forms plan, and the open client question on service-area pages
 
+### sedlacik-studio
+
+- [profile.md](clients/sedlacik-studio/profile.md) — Sedlacik Studio, photography studio (Montreal area), Squarespace 7.1 site, GBP pin Laval, 5.0 from 10 reviews; potential pro bono client, not onboarded, no agreement
+- [recommendations.md](clients/sedlacik-studio/recommendations.md) — GBP-first gap analysis: name/phone mismatch, empty meta description, no H1s, generic WebSite schema only, "my gallery" title; baseline and written agreement before work
+
 ### tipicita-kinesio
 - [profile.md](clients/tipicita-kinesio/profile.md) — Emmanuelle Mesnard, kinésiologue + coach de vie, relocated Eysines/Mérignac → Le Bouscat (19 Aug 2026); 47 Google + 73 Résalib reviews, all 5.0
 - [keywords.md](clients/tipicita-kinesio/keywords.md) — 15 keywords tracked; top priority: `coach de vie le bouscat` (already #1) and `kinésiologue le bouscat` (dense local competition)
