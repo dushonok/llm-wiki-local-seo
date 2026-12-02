@@ -117,6 +117,12 @@ an LLM's unverifiable opinion. A page synthesizing multiple sources lists all of
 
 ## 6. Operations
 
+Start every entry in `wiki/log.md` with a greppable header:
+
+`## [YYYY-MM-DD] <op> | <short title> [| agent: <agent-or-platform>]`
+
+where `<op>` is one of `ingest`, `query`, `lint`, `onboard`, or `brief`.
+
 ### Ingest
 Triggered when the user adds something to `raw/` (or pastes/describes something
 that should be saved there first) and wants it folded into the wiki.
@@ -149,9 +155,15 @@ Run periodically, or when asked ("lint the wiki", "check <client> for gaps"):
 3. Flag orphan pages — not linked from `index.md` or any other page.
 4. Flag missing cross-references — e.g. a competitor page mentioning a keyword that
    isn't in the client's `keywords.md`.
-5. Report findings to the user rather than silently "fixing" them, unless the fix
-   is unambiguous (e.g. adding a missing index.md entry).
-
+5. Check for internal links whose target file does not exist.
+6. Check for internal links whose heading anchor does not exist.
+7. Check for duplicate or overlapping topic pages.
+8. Check for archived pages still presented as active in `wiki/index.md`.
+9. Check for pages that cite `raw/` sources that no longer exist at the
+   listed path.
+10. Report findings to the user rather than silently "fixing" them, unless the fix
+    is unambiguous (e.g. adding a missing index.md entry).
+    
 ## 7. Onboarding a new client
 
 1. Create `raw/clients/<client-slug>/` and `wiki/clients/<client-slug>/`.
@@ -183,12 +195,86 @@ a keyword's difficulty.
   to matter.
 
 
-## Model integrity
+## 10. Multi-agent use
 
-This wiki requires Cursor Composer (any version) or xAI Grok (any version) for ingest, synthesis, lint, and any task that changes wiki content. Other model families, including Claude, may read the wiki but must not modify it.
+This wiki may be maintained by more than one AI agent or platform, including
+Claude, Grok, Cursor Composer, Codex, and other compatible agents. This file
+is the shared schema. Do not substitute another platform’s defaults, formatting
+habits, or general SEO advice for these rules.
 
-At the beginning of every task, state the model selected in the Cursor UI.
-If the active model is not Composer or Grok, do not make file changes. Stop and tell the user:
-"Neither Composer nor Grok is active. I will not modify the LLM Wiki until you select Composer or Grok."
+### Before any operation
 
-If model identity cannot be verified, assume it is not Composer or Grok and do not modify the wiki.
+- Assume another agent may have changed the wiki since the last session.
+- Re-read this file, `wiki/index.md`, `wiki/log.md`, and any page you are
+  about to edit immediately before editing it.
+- Do not rely on a prior session’s memory of a page’s current contents.
+- If this file, `wiki/index.md`, or a client page appears inconsistent with
+  the current wiki, report the inconsistency before making unrelated changes.
+
+### Concurrent use
+
+- Do not make concurrent writes to this repository.
+- Run only one ingest, query, lint, onboarding, or content-brief operation
+  at a time.
+- Do not run two agents’ ingest jobs, bulk edits, or lint passes against
+  the same wiki simultaneously.
+- If this repository is version-controlled with Git and a merge conflict
+  occurs, stop and ask the user to resolve it. Do not automatically choose
+  between conflicting versions.
+
+### Cross-agent consistency
+
+- Follow the folder structure, slug rules, frontmatter schema, linking
+  conventions, and logging conventions in this file exactly.
+- Do not introduce platform-specific frontmatter fields, status values,
+  heading styles, citation formats, or file-naming conventions.
+- Do not import SEO advice, writing preferences, or “best practices” from
+  another model, platform, or external source unless they are supported by
+  a source in `raw/` or clearly labeled as an open question.
+- Treat `raw/` as immutable. Never edit, rename, delete, or overwrite files
+  in `raw/`.
+- Treat `wiki/` as the maintained knowledge layer.
+- Treat `templates/` as structural skeletons, not a place to store client
+  copy or SEO recommendations.
+
+### Conflict handling
+
+- Use the existing conflict rules in this file.
+- Do not silently overwrite, delete, or demote existing wiki content.
+- Before replacing an `active` claim, recommendation, keyword target, or
+  competitor assessment, check whether the new evidence actually supersedes
+  the old evidence.
+- If sources or pages conflict:
+  1. State that a conflict exists.
+  2. Preserve the relevant existing claim and the new claim.
+  3. Link both sources.
+  4. Set the affected page or section to `needs-review` when the conflict
+     is material or unresolved.
+  5. Ask the user to resolve material conflicts when possible.
+- If approval is unavailable, do not delete or replace disputed content.
+  Mark the page `needs-review` and report the conflict.
+
+### After any operation
+
+- Update `wiki/index.md` when a page is added, renamed, archived, or merged.
+- Update the `updated` field on materially changed pages.
+- Where feasible, verify that internal Markdown links and heading anchors
+  resolve correctly.
+- Ensure every new page is linked from `wiki/index.md` or another reachable
+  wiki page.
+- At the end of the operation, report:
+  - Files created, updated, renamed, archived, or merged
+  - A concise summary of what changed and why
+  - New or unresolved conflicts
+  - Pages marked `needs-review`
+  - Any broken links, missing index entries, or schema deviations found
+
+### Change history
+
+- Append every operation to `wiki/log.md` using the format defined in §6.
+- Include the agent or platform name in the log entry, for example:
+  `## [YYYY-MM-DD] ingest | Acme Plumbing competitor capture | agent: Claude`
+- If this repository is version-controlled with Git, commit after each
+  completed operation with a message identifying the operation and source.
+- Do not use Git history as a substitute for `wiki/log.md`; the log records
+  the wiki operation, while Git records file-level changes.
