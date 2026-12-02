@@ -69,6 +69,11 @@ General SEO/local SEO knowledge, not tied to a client.
 - [4-week-plan.md](clients/groupe-nova/4-week-plan.md) — initial fixed-price audit project on the owner's own estimates (40.5h, 2026-10-19): Wk1 audit + broken page + duplicate homepage + titles/meta → Wk2 GBP alignment, alt text, schema, review-request process → Wk3 directories + English URL cleanup + re-crawl → Wk4 keyword research + report; low-priority items (author archives, HSTS, GBP photos/Q&A, image compression, posting plan) parked in ongoing maintenance
 - [monthly-support.md](clients/groupe-nova/monthly-support.md) — draft retainer after the audit, on the owner's estimates sheet ($35/h): $600/month for 3 months (51.2h: homepage Montreal, service pages, forms, GBP catch-up, 6 regional Google Ads landing pages, 5 SEO location pages) then $300/month; Google Ads launch Feb–March 2027 impact, embedded-forms plan, and the open client question on service-area pages
 
+### rank-and-rent
+- [profile.md](clients/rank-and-rent/profile.md) — not an outside client: the user's own lead-gen microsites with no paying client yet; lead PII stays in the CRM
+- microsites/
+  - [septic-tank-inspection-wilmington-nc.md](clients/rank-and-rent/microsites/septic-tank-inspection-wilmington-nc.md) — septic tank inspection Wilmington NC (+17 towns), live; `no-contractor`, first lead `received` (perc test, Boiling Spring Lakes, 2026-11-29)
+
 ### sedlacik-studio
 
 - [profile.md](clients/sedlacik-studio/profile.md) — Sedlacik Studio, photography studio (Montreal area), Squarespace 7.1 site, GBP pin Laval, 5.0 from 10 reviews; potential pro bono client, not onboarded, no agreement
