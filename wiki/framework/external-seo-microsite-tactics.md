@@ -178,11 +178,12 @@ Unindexed citations = zero SEO value.
 - These tools nudge Google's crawler toward a specific URL without requiring you to own/authenticate the citation site
 - Drip-feed submissions (~5/day) rather than blasting all at once (mass submission looks like manipulation)
 
-> **Conflict — needs review (Call #63):** asked about indexing citations, Jesse said to put every URL tied to
-> the site — the microsite's citation and profile URLs — into Omega Indexer **at once, no dripping**, then
-> run it again two or three weeks later. This contradicts the ~5/day drip above. Both claims are kept until
-> resolved. Scope: microsite citation/profile URLs only; directory launches are a separate case
-> ([[directory-strategy.md]]).
+> **Conflict resolved — keep the ~5/day drip (user decision, 2026-12-02).** For reference: in Call #63,
+> asked about indexing citations, Jesse said to put every URL tied to the site — the microsite's citation
+> and profile URLs — into Omega Indexer **at once, no dripping**, then run it again two or three weeks
+> later. The user chose to keep the drip above as the rule for microsites; Jesse's approach is kept here
+> only as a recorded alternative. Scope: microsite citation/profile URLs only; directory launches are a
+> separate case ([[directory-strategy.md]]).
 
 - Confirm indexing via bulk index checker (e.g., duplichecker.com/google-index-checker.php)
 
