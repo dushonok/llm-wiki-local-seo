@@ -2,7 +2,7 @@
 type: framework
 client: none
 status: active
-updated: 2026-11-23
+updated: 2026-12-02
 sources:
   - "raw/framework/Directory Launched 28 Days Ago - 485 Clicks - AI SEO Rank Expand Academy.md"
   - "raw/framework/Community Call 56 - Directory Blueprint as Force Multiplier - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
@@ -17,6 +17,7 @@ sources:
   - "raw/framework/AI Directories · 8 Get It Indexed - ☰ AI Directories · AI SEO Rank Expand Academy.md"
   - "raw/framework/AI Directories · 9 Get Paid - ☰ AI Directories · AI SEO Rank Expand Academy.md"
   - "raw/framework/community call 61 - Scaling AI SEO, Sticky Clients - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
+  - "raw/framework/Community Call 62 - Automation Meets Rank-and-Rent - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
 ---
 
 # Directory Strategy
@@ -200,6 +201,17 @@ Same-day test (swimming pool contractors, Florida): ~95% overlap on open reviewe
 **DataForSEO caveat:** Database, not live scrape — Blueprint drops listings not updated in ~1 year (~1% closed businesses may slip through; catch on claim/outreach).
 
 **Outscraper rules:** Pick category from dropdown (not free-text search — Jesse's $317 / 119k junk rows lesson). State-wide location, default fields, CSV not Excel, skip email add-ons on pull (emails after clean list ~$3/1k domains).
+
+---
+
+## Keeping Listings Fresh (Call #62)
+
+- Re-pull listing data with DataForSEO (a few dollars per 1,000 businesses), monthly or quarterly depending
+  on cash flow.
+- Drip the updates out over several days so Google reads ongoing upkeep, not one batch.
+- Star ratings that drift too far from reality risk a penalty.
+- A real, named publisher persona from an adjacent niche (e.g. a beauty educator for a med spa directory)
+  helps E-E-A-T, with no real downside (Jesse).
 
 ---
 

@@ -2,7 +2,7 @@
 type: framework
 client: none
 status: active
-updated: 2026-11-23
+updated: 2026-12-02
 sources:
   - "raw/framework/Reddit Mentions for AI Inclusion - 🌱🌱 Advanced Courses · AI SEO Rank Expand Academy.md"
   - "raw/framework/🎙️ The Wisdom's In The Calls - Getting Cited by AI  · AI SEO Rank Expand Academy.md"
@@ -12,6 +12,7 @@ sources:
   - "raw/framework/Pasted image 20261010085447.png"
   - "raw/framework/Pasted image 20261010085748.png"
   - "raw/framework/Community Call 44 - Getting Mentioned Is the Game - 🎙️ The Call Vault · AI SEO Rank Expand Academy 1.md"
+  - "raw/framework/Community Call 63 - Microsite Contest 1 Debrief - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
 ---
 
 # Getting Cited by AI
@@ -123,6 +124,19 @@ sources:
 - Creates a virtuous indexing loop
 
 **Principle:** Your own domain is the most reliable indexing tool you have. Use one page of it to power up everything pointing at you.
+
+---
+
+## Freshness, First 200 Words & Fixing Wrong AI Descriptions (Call #63)
+
+Justin's recommendations for AI search:
+- Add Wikidata markup for the entities you mention.
+- Refresh key pages inside a 30-day window.
+- Answer the query in the first 200 words.
+
+**When AI describes your site wrong:** Blair's main radon site was framed as a directory, and AI answers
+kept saying it didn't perform the service. Fix the pages, then submit the updated URLs to Brave Search
+(https://search.brave.com/submit-url) — the call described Brave as the index LLMs pull from.
 
 ---
 

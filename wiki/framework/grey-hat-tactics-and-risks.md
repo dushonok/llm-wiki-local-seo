@@ -2,12 +2,14 @@
 type: framework
 client: none
 status: active
-updated: 2026-11-23
+updated: 2026-12-02
 sources:
   - "raw/framework/Easy to use CTR Software  Traffic Tool - AI SEO Rank Expand Academy.md"
   - "raw/framework/GBP ranking driving signals vs interactions on the listing - AI SEO Rank Expand Academy.md"
   - "raw/framework/Community Call 20 - 🎙️ The Call Vault · AI SEO Rank Expand Academy 1.md"
   - "raw/framework/Community Call 13 - 🎙️ The Call Vault · AI SEO Rank Expand Academy 1.md"
+  - "raw/framework/Community Call 64 - Transparency Meets Black Hat Testing - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
+  - "raw/framework/How to make your texts 99% human-like and fly under the radar - AI SEO Rank Expand Academy.md"
 ---
 
 # Grey Hat Tactics & Risks
@@ -108,6 +110,30 @@ Instead of CTR manipulation:
 **Consensus:** Purchased or bulk **fake reviews do not stick**; **FTC** risk on client work. **Account-level suspension** is common — one Gmail per GBP, never mix client assets. Safer paths: legitimate long-relationship testimonials, or reviews on **Facebook / Foursquare / niche platforms** when real — not purchased GBP packs.
 
 **Call #13 (documented, high risk):** Suite-in-commercial-building verification tricks (industrial parks, burner inboxes) appear in call notes — see [[gbp-creation-strategy.md]] for legitimate methods; treat shortcut captures as policy/grey-zone only.
+
+---
+
+## Contest #2 Black-Hat Testing Debate (Call #64)
+
+The group debated testing negative backlinks, Fiverr links and click-through manipulation in contest #2.
+Rough consensus: most old-school black hat no longer does much damage since Google's AI filtering lifted
+old penalties — click manipulation is the possible exception. A low paid-link spend cap was floated, and
+the hosts considered entering themselves as a deliberate target. Community opinion, not tested data yet.
+
+---
+
+## AI-Text "Humanizing" & AI Detectors
+
+**The method (member post, Nov 2026 — detection evasion):** generate 10 texts of ~2,000 words with
+Claude/ChatGPT, run each through mypaperclean (paid rewriter), check them with Pangram (paid detector)
+until they score ~99% human, then give Claude the 10 original/rewritten pairs and ask it to reverse-engineer
+the differences into a reusable "writing skill." Claimed result: subscriptions no longer needed. No ranking
+data was given.
+
+**Counter-evidence (Call #64):** in the Nov 2026 core update, traffic loss tracked **thin content**, not AI
+authorship — 150-word hand-written pages lost ~85% while 4,000-word pages on the same site gained. Neither
+Google Deep Review nor GPTZero reliably predicted which pages lost traffic; the takeaway was to judge quality
+by eye, not by a detector score. So there is no evidence in `raw/` that passing a detector protects rankings.
 
 ---
 

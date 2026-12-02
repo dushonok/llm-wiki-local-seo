@@ -2,9 +2,10 @@
 type: framework
 client: none
 status: active
-updated: 2026-11-25
+updated: 2026-12-02
 sources:
   - "raw/framework/google-deep-review-google-research.md"
+  - "raw/framework/Community Call 64 - Transparency Meets Black Hat Testing - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
 ---
 
 # Google Deep Review
@@ -34,6 +35,7 @@ sources:
 - **Alpha API** — No SLA; endpoints may break.
 - **Confidentiality** — Client contracts, unreleased financials, or PII-heavy exports are still uploaded to Google’s service under their retention policy — use redacted copies or client approval.
 - **Not an SEO oracle** — It does not know your live SERPs, GBP, or GSC; it only stress-tests **what’s in the file**.
+- **Doesn't predict ranking loss** — Tested against pages that lost traffic in the Nov 2026 core update, it (and GPTZero) did not reliably flag them (Call #64).
 
 ## Use cases for this wiki / local SEO practice
 

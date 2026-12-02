@@ -2,7 +2,7 @@
 type: framework
 client: none
 status: active
-updated: 2026-11-26
+updated: 2026-12-02
 sources:
   - "raw/framework/⭐The Contest Brain AI Pack - 🚀 The Microsite Contest · AI SEO Rank Expand Academy.md"
   - "raw/framework/2026-11-26-microsite-contest-brain-moved-to-contest-brain-agent.md"
@@ -11,6 +11,8 @@ sources:
   - "raw/framework/Microsite Contest Day 22 One Contestant Is Beating Everyone (on both queries) - Rank Expand Academy.md"
   - "raw/framework/Community Call 13 - 🎙️ The Call Vault · AI SEO Rank Expand Academy 1.md"
   - "raw/framework/Community Call 20 - 🎙️ The Call Vault · AI SEO Rank Expand Academy 1.md"
+  - "raw/framework/Community Call 63 - Microsite Contest 1 Debrief - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
+  - "raw/framework/Community Call 64 - Transparency Meets Black Hat Testing - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
 ---
 
 # Microsite Q&A Reference
@@ -281,11 +283,62 @@ The #1 contestant is using a strategy that looks like a **real, well-established
 
 ---
 
+## Microsite Contest #1: Final Debrief (Call #63)
+
+Two contestants reached #1. Final evidence still lives in the Contest Brain ([[microsite-contest-brain.md]]);
+this section records what Call #63 said about the winning site
+(https://gettysburgmoldremediationpros.com/).
+
+**Winner's structure (per the Winning Site's Blueprint lesson):** 119 pages — 1 home page, 9 service pages,
+36 town pages, 58 articles, 4 guides.
+
+**Three changes going into the Blueprint:**
+1. Longer home page — the winner's ran about 4,500 words.
+2. Social profiles created in week one.
+3. FAQ markup on every page type — 7 of the 10 scoring sites had it on most pages.
+
+**Other things members noticed on the winner:** about 250 internal links on the home page; a red 24/7 call
+button above the menu; pricing detail; license number in the hero and footer; social profiles linked right
+under the hero.
+
+**Blog posts:** the winner shipped a batch of blog posts mid-contest, dropped, then came back higher.
+Jesse: this proves the "no blogs" position wrong in some regard.
+
+> **Conflicts with the Day 22 section above:** Day 22 recorded the leader as "~50 pages, built once, left
+> alone, no 100-page site." The final winner had 119 pages and published mid-contest. Day 22 is an interim
+> snapshot (already marked superseded); use this section and the Brain for winner facts.
+
+**Other member evidence from the call:**
+- Blair: about 51 leads across his radon and mold sites; radon leads sold at $75 each. Search Console showed
+  leads came from city pages, not the two contest towns. Paid links didn't seem to move the needle — he is
+  cutting link spend ~90% in favor of socials, citations and press releases.
+- YouTube Shorts rank quickly in the Shorts tab (Blair now rolls them out to clients).
+- A service site that has held page one for a couple of years: 4,000–7,000 words per page, 544 internal links
+  on the home page, updated at least every 90 days.
+- Brandon: sites still ranking after 12 and 20 years with no link building and few citations — strong on-page
+  foundation, internal linking, schema kept current, FAQs left open (not behind accordions), font sizes people
+  over 40 can read on a phone.
+- Kate: exact-match-domain site published, never touched, still placed.
+- Community recommendation restated: put proper disclosures on the microsite that it is a lead-generation site.
+
+## Microsite Contest #2: Rules Discussed (Call #64)
+
+- Cumulative scoring; every contestant's site and identity published from day one (no secrecy).
+- Debate on testing black-hat tactics (negative backlinks, Fiverr links, click manipulation) — see
+  [[grey-hat-tactics-and-risks.md]]. If paid links are allowed, a low spend cap was floated so money alone
+  can't buy the win.
+- The Contest Brain AI Pack and the Winner's Playbook (22-page PDF with tracker and prompts) were released.
+
+---
+
 ## Summary: The Recurring Theme
 
 Across 30+ questions and ongoing contests, one pattern emerges: **Build first, optimize second.** The tools are rough estimates. Your site will teach you more than any tool. Small moves compound. Start cheap, measure real results, then scale what works.
 
 **Build-and-leave-alone beats constant optimization.** The winning microsite in the contest stayed at #10 by being stable and surrounded by matching profiles, while sites being constantly tweaked swapped positions daily.
+
+> **Conflict (Call #63):** the final contest winner published blog posts mid-contest and came back higher.
+> "Build and leave alone" is Day 22 interim evidence — see the final debrief above.
 
 ---
 

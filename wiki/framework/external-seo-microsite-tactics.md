@@ -2,7 +2,7 @@
 type: framework
 client: none
 status: active
-updated: 2026-10-27
+updated: 2026-12-02
 sources:
   - "raw/chat-notes/chat-summary-rank-microsite-fast.md"
   - "raw/framework/Community Call 43 - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
@@ -15,6 +15,8 @@ sources:
   - "raw/framework/launchwithbryan.com website by  AI SEO Rank Expand Academy.md"
   - "general SEO reasoning (not raw-sourced) — see traceability note in 'Updating a Microsite Builder' section below"
   - "live code review of external website-launchpad builds C:\\Projects\\website-launchpad\\Sewer-Line-Repair-San-Diego-CA and C:\\Projects\\website-launchpad\\Sewer-Line-Repair-Portland-OR (2026-10-13) — one-off reviews, not onboarded as tracked wiki clients; see 'Don't Build a Separate Page for the Primary Location' section below"
+  - "raw/framework/Community Call 63 - Microsite Contest 1 Debrief - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
+  - "raw/framework/Community Call 64 - Transparency Meets Black Hat Testing - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
 ---
 
 # External SEO Tactics for Fast-Ranking Microsites
@@ -175,6 +177,13 @@ Unindexed citations = zero SEO value.
 - Use a third-party indexer tool: Omega Indexer, IndexChex, PrePostSEO
 - These tools nudge Google's crawler toward a specific URL without requiring you to own/authenticate the citation site
 - Drip-feed submissions (~5/day) rather than blasting all at once (mass submission looks like manipulation)
+
+> **Conflict — needs review (Call #63):** asked about indexing citations, Jesse said to put every URL tied to
+> the site — the microsite's citation and profile URLs — into Omega Indexer **at once, no dripping**, then
+> run it again two or three weeks later. This contradicts the ~5/day drip above. Both claims are kept until
+> resolved. Scope: microsite citation/profile URLs only; directory launches are a separate case
+> ([[directory-strategy.md]]).
+
 - Confirm indexing via bulk index checker (e.g., duplichecker.com/google-index-checker.php)
 
 ### Step 5: Quarterly Audit
@@ -397,6 +406,36 @@ restructuring the URL pattern):
 - Next offers (additional services, affiliates, etc.) go to an already-warm audience
 
 **Lesson:** SEO services are the front door. The list is the actual business.
+
+---
+
+## Metro Coverage, Geo Splits & Footprint (Calls #63–64)
+
+**Mosaic strategy (Call #63):** several isolated microsites in one metro with overlapping service areas,
+each with its own phone number, never linked to each other, so one or two solid contractors can take all
+the leads. Building for the cities around one that works was framed this way rather than as
+cannibalization. One member has had five of his own sites on page one for the same keywords.
+
+**Multi-state / multi-location (Call #64):** don't spread one website across several states — build a
+separate microsite per state or city. For a real multi-location business that stays on one domain
+(Ken Peluso's 15-year roofing client): location subdirectories, and each location still needs its own
+Google Business Profile, unique content and unique schema.
+
+**Brand footprint (Call #64):** to avoid a Google-visible link between microsites and a client's own brand,
+keep the brand name in the microsite's logo only — never in the domain or copy. Callers rarely question
+a branded or affiliate microsite that doesn't match the business answering the phone.
+
+**Links vs. citations (Call #63):** Blair's bought links didn't seem to move the needle; he is cutting link
+spend ~90% in favor of socials, citations and press releases.
+
+**Buying citations at scale (Calls #62–63):** go wholesale rather than one at a time — a cheap Fiverr
+contact or a bulk Whitespark order; BrightLocal at roughly $1–2 per citation with prepaid credits; Patch
+(local news) named as worth about $5 a month; PRLog for free press releases. Citations for multi-location
+businesses stayed unresolved. Social profiles: create in week one; building them at scale is unsolved.
+
+**Freshness (Call #63):** ask Claude Code to create a cron job that runs page updates on a schedule.
+
+**Disclosure:** community recommendation is to label the microsite as a lead-generation website.
 
 ---
 

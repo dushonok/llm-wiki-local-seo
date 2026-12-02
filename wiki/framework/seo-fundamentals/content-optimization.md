@@ -2,11 +2,13 @@
 type: framework-foundation
 client: none
 status: active
-updated: 2026-09-29
+updated: 2026-12-02
 sources:
   - "raw/framework/1. SEO Fundamentals - Learn How to Optimize your Content - Content optimization.md"
   - "raw/framework/1. SEO Fundamentals - Learn How to Optimize your Content - SEO Copywriting 4 Steps to Write Commercial Pages That Get Visibility.md"
   - "raw/framework/1. SEO Fundamentals - Learn How to Optimize your Content - Content Optimization The Complete Guide.md"
+  - "raw/framework/Community Call 63 - Microsite Contest 1 Debrief - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
+  - "raw/framework/Community Call 64 - Transparency Meets Black Hat Testing - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
 ---
 
 # Content Optimization Fundamentals
@@ -135,7 +137,8 @@ Sections:
 
 Style: Professional, reassuring, urgency-driven
 Tone: Friendly, not overly salesy
-Word count: 800–1,200 words
+Word count: 2,000–3,000 words if this is the microsite home page;
+            800–1,200 words for an inner service page
 ```
 
 ### Step 4: Write for Both Engines & Humans
@@ -246,6 +249,14 @@ Anticipate doubts:
 - **Longer pages often rank better** — Because they naturally cover more of the topic, addressing more search intent variations
 - **Depth matters more than length** — A 1,500-word page covering one topic thoroughly beats a 3,000-word surface-level page
 - **Minimum useful length** — Most ranking pages have 300+ words, many have 1,000+
+- **Microsite home page: 2,000–3,000 words** — In microsite contest data the best home pages ran
+  2,000–3,000 words (Call #64); the contest #1 winner's home page ran about 4,500 (Call #63).
+- **Thin pages are what the Nov 2026 core update hit** — One member's client lost ~85% of blog
+  traffic on 150-word hand-written pages, while their 4,000-word pages on the same site gained
+  clicks. Loss tracked thin content, not AI authorship (Call #64). A roofing site averaging ~1,400
+  words per town page (against an 800-word minimum) was cited as a live example.
+- **Tension with "depth over length":** the bullets above are microsite practice evidence; they do
+  not override the depth rule — a long page still has to cover the topic, not pad it.
 
 ### Depth Over Wordiness
 Compare:
@@ -297,7 +308,7 @@ Why Burst Pipes Are Dangerous
 - [ ] Paragraphs are 2–4 sentences max
 - [ ] Includes 5+ bullet points or lists
 - [ ] Includes 2–3 relevant images (with alt text)
-- [ ] Word count: 300+ for thin pages, 800+ for service pages, 1,000+ for guides
+- [ ] Word count: 2,000–3,000 for a microsite home page, 800+ for service pages (contest town pages ~1,400), 1,000+ for guides; 300+ absolute minimum — ~150-word pages are what the Nov 2026 core update hit
 - [ ] Includes schema markup (LocalBusiness, Service, FAQPage, etc.)
 - [ ] FAQ answers are flat/visible (or, if accordion, answer text is server-rendered — not JS-injected on click)
 - [ ] Meta description is unique and <160 characters

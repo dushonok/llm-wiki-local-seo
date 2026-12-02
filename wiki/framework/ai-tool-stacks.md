@@ -2,7 +2,7 @@
 type: framework
 client: none
 status: active
-updated: 2026-11-25
+updated: 2026-12-02
 sources:
   - "raw/framework/AI Stacks Members Are Actually Using - 🎙️ The Wisdom's In The Calls · AI SEO Rank Expand Academy.md"
   - "raw/framework/google-deep-review-google-research.md"
@@ -11,6 +11,9 @@ sources:
   - "raw/framework/AI video - What are you building this week · AI SEO Rank Expand Academy.md"
   - "raw/framework/How I make the posts and the shorts (Claude Code + OpenArt) - Bryan Collins - AI SEO Rank Expand Academy.md"
   - "raw/framework/Reddit Lead Alerts free monitoring tool, telegram bot & automation! · AI SEO Rank Expand Academy.md"
+  - "raw/framework/Community Call 62 - Automation Meets Rank-and-Rent - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
+  - "raw/framework/Community Call 63 - Microsite Contest 1 Debrief - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
+  - "raw/framework/Community Call 64 - Transparency Meets Black Hat Testing - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
 ---
 
 # AI Tool Stacks: Practical Combinations That Work
@@ -219,6 +222,12 @@ sources:
 
 **Tools:**
 - GoHighLevel ([gohighlevel.com](http://gohighlevel.com))
+
+---
+
+**Update (Call #62):** GoHighLevel numbers cost about $1.15/month plus Twilio usage. Texting requires A2P
+registration; one member routes texts by webhook through a single A2P-verified agency number instead of
+verifying every tracking number.
 
 ---
 
@@ -512,6 +521,22 @@ This represents a new meta-layer: instead of "rank for this keyword," the work b
 
 ---
 
+## Video & Freshness Automation (Calls #62–64)
+
+- **Jesse (Call #62):** YouTube scripts from Claude, rendered on his own GPU/CPU — 100+ videos a week.
+- **Michael (Call #62):** ~1,000 videos a day for a piano-niche client (replacing vidIQ). Earlier on AWS Lambda
+  with Remotion, now on free Google Colab GPU credits. AI only plans the content; rendering is programmatic,
+  not generative.
+- **Shorts (Call #63):** script a long video in sections, then have Claude Code cut it into Shorts that each
+  open on a hook. Shorts rank quickly in the YouTube Shorts tab.
+- **Freshness (Call #63):** have Claude Code create a cron job that runs site updates on a schedule.
+- **Claude plans (Call #64):** one member built two directories in two weeks on the $20/month plan (the second
+  with 4,000 listings) despite usage limits; heavier microsite builds were said to need the $100+ tier.
+  Sonnet recommended for heavy builds (Opus and Fable burn tokens fast; Fable for genuinely complex multi-app
+  work). Sub-agents and routing trivial tasks to Haiku save tokens.
+
+---
+
 ## Document QA (Google Deep Review)
 
 **When:** After you draft a long deliverable — client audit PDF, microsite brief pack, proposal — not for SERP/rank data.
@@ -519,6 +544,7 @@ This represents a new meta-layer: instead of "rank for this keyword," the work b
 **Tool:** [Google Deep Review](https://research.google/deepreview/) — 2 free document reviews/week; alpha API with Gemini key for volume. Agentic pipeline: segment → budget → parallel verify → synthesize/ground.
 
 **Use in stack:** Generation (Claude/GPT) → export PDF → Deep Review for contradiction/gap pass → human ship. See [[google-deep-review.md]] for local SEO use cases, limits, and confidentiality.
+Not a ranking-risk detector: it did not predict which pages lost traffic in the Nov 2026 core update (Call #64).
 
 ---
 

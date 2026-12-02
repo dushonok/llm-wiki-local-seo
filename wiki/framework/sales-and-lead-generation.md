@@ -2,7 +2,7 @@
 type: framework
 client: none
 status: active
-updated: 2026-11-24
+updated: 2026-12-02
 sources:
   - "raw/framework/2026-11-24-montreal-maps-cold-outreach-field-notes.md"
   - "raw/framework/🎙️ The Wisdom's In The Calls - Getting Clients When Cold Outreach Feels Dead · AI SEO Rank Expand Academy.md"
@@ -15,6 +15,8 @@ sources:
   - "raw/framework/FAKE Garage Door Websites Are Stealing Your Leads & Selling Them Back  Garage Door Marketing by Blair Witkowski - Rank Expand Academy.md"
   - "raw/framework/Community Call 13 - 🎙️ The Call Vault · AI SEO Rank Expand Academy 1.md"
   - "raw/framework/Community Call 20 - 🎙️ The Call Vault · AI SEO Rank Expand Academy 1.md"
+  - "raw/framework/Community Call 62 - Automation Meets Rank-and-Rent - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
+  - "raw/framework/Community Call 63 - Microsite Contest 1 Debrief - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
 ---
 
 # Sales and Lead Generation
@@ -284,6 +286,31 @@ Everly
 **What buyers say they want:** **Phone calls**, not rankings, geo-grids, or thick reports. Directories remain a top **lead source** for agencies (see [[directory-strategy.md]] as sales infrastructure).
 
 **Pricing anchors from the call:** $499 flat sites can sell; **$99/mo** maintenance and **$249/yr** renewals; SEO retainers often **$1,250–$2,500/mo** floor; paid ads sometimes needed to qualify serious clients.
+
+---
+
+## Rank-and-rent deal cycle (Calls #62–63)
+
+**Ethan's cycle (Call #62):** live-transfer the lead → vet the contractor by listening in → send a Loom
+pitch → free trial → percentage of profit → convert to a flat fee. See also
+[[#Approach #5: The Free Trial Close (Prove Value Before Billing)]].
+
+**Clustering for flat fees (Call #63):** Steve's leads went from about 2 a day to about 12 in a week across
+300+ sites, all on commission. If he did it again he'd cluster sites in a couple of states so together they
+produce enough leads for a flat fee.
+
+**Selling leads (Call #63):** Blair sold radon leads at $75 each. A branded personal site makes selling leads
+easier, and proof in one city becomes the pitch in the next.
+
+**Packaging (Call #63):** one member sells GBP management at $300/month, $500 with social, built on Astro
+sites (Claude Code) plus GoHighLevel.
+
+**Follow-up copy (Call #62):** Brandon added six Fiverr-made videos to his GoHighLevel sequence and used
+Chris Voss negotiation tactics in the text copy; responses lifted within 12 hours across roughly 155,000
+contacts.
+
+**Picking what to rank (Call #62):** work backward from the exact search phrase plus location people
+actually type into Google.
 
 ---
 

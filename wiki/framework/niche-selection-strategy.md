@@ -2,7 +2,7 @@
 type: framework
 client: none
 status: active
-updated: 2026-11-23
+updated: 2026-12-02
 sources:
   - "raw/framework/48 - Niches Within Niches - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
   - "raw/framework/49 - The 12-Minute Microsite - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
@@ -12,6 +12,8 @@ sources:
   - "raw/framework/Bilingual sites Worth it - how to do it - AI SEO Rank Expand Academy.md"
   - "raw/framework/Domains - weird extensions - AI SEO Rank Expand Academy.md"
   - "raw/framework/Community Call 20 - 🎙️ The Call Vault · AI SEO Rank Expand Academy 1.md"
+  - "raw/framework/Community Call 62 - Automation Meets Rank-and-Rent - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
+  - "raw/framework/Community Call 63 - Microsite Contest 1 Debrief - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
 ---
 
 # Niche Selection & Microsite Strategy
@@ -212,6 +214,24 @@ Mark's actual results:
 - **2–4 week rankings** typical
 - **$2–5 per site** operational cost
 - **30% conversion to ranking** threshold for profitability
+
+### Quantity vs. Quality (Call #63)
+
+- Blair: 10 excellent sites in one geographic area beat hundreds of thin ones.
+- Jesse: new members should build 10–20 sites to find which niche works, then double down; a site that
+  costs about $12 to build changes the math.
+- Steve (300+ sites): would cluster in a couple of states next time — see
+  [[sales-and-lead-generation.md#Rank-and-rent deal cycle (Calls #62–63)]].
+
+### Early Results & Aged Domains (Calls #62–63)
+
+- One member: 10 Playbook microsites live at about an hour per site, getting calls (Call #62).
+- Steve, 27 days in: about 10 leads a day across his sites; average keyword position 22 → 18 in two weeks.
+- Mitchie: a month-old contractor site got 15 leads in 23 days, went quiet for two weeks, then ~4 a week;
+  cheap Bing ads did little.
+- Tom: a 13–14-year-old repurposed domain landed a lead the next day. Jesse's theory: a short "honeymoon"
+  ranking boost before durable rankings settle in.
+- Kate: exact-match-domain site published and never touched still placed (Call #63).
 
 ---
 
