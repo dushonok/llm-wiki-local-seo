@@ -29,8 +29,8 @@ wrong or outdated, note that in the relevant wiki page (with a link back to the
 stale source) rather than touching the source. If the user wants a raw file
 corrected, that's their call, not an automatic action.
 
-**Rule: `wiki/` is the only layer you actively maintain.** Every ingest, query, or
-lint pass reads and writes here.
+**Rule: `wiki/` is the only layer you actively maintain.** Every ingest, query,
+status, lint, onboarding, or brief operation reads and writes here.
 
 **Rule: `templates/` is structural, not content.** Templates hold skeletons and
 schemas (HTML/CSS/JSON). Actual client copy lives in `wiki/` as a content brief
@@ -53,7 +53,8 @@ raw/
 wiki/
   index.md                  Catalog of every page in the wiki. Kept current
                              on every ingest.
-  log.md                    Append-only history of every ingest / query / lint.
+  log.md                    Append-only history of every ingest / query / status /
+                              lint / onboard / brief operation.
   framework/                 Distilled, general-purpose SEO knowledge — not
                              tied to one client. This is what makes every new
                              client faster than the last one.
@@ -70,9 +71,10 @@ wiki/
         <competitor-slug>.md  One page per competitor analyzed for this client.
       recommendations.md     On-page SEO recommendations / gap analysis for
                               the client's existing site.
-      microsites/
-        <microsite-slug>.md  Status, target keyword/location, and content
-                              brief for a microsite built for this client.
+      microsites/
+        <microsite-slug>.md  Status, target keyword/location, content brief,
+                              lead-tracking status, and contractor assignment
+                              for a microsite built for this client.
 
 templates/
   pages/       Single-page HTML/CSS skeletons (e.g. a local-service landing page).
@@ -115,13 +117,114 @@ sources: [raw/clients/<slug>/..., raw/framework/...]
 this is what keeps the wiki traceable back to source-of-truth instead of becoming
 an LLM's unverifiable opinion. A page synthesizing multiple sources lists all of them.
 
+### Microsite frontmatter
+
+For pages with `type: microsite-brief`, add these fields to the standard
+frontmatter:
+
+```yaml
+microsite_status: no-contractor | contractor-assigned | contractor-lost
+first_lead_status: none | received | responded | closed | lost
+second_lead_status: none | received | responded | closed | lost
+contractor_name: ""
+contractor_contact: ""
+contractor_assigned_date: ""
+contractor_lost_date: ""
+contractor_notes: ""
+```
+
+
+
+Rules:
+
+- A newly created microsite defaults to:
+
+```yaml
+microsite_status: no-contractor
+first_lead_status: received
+second_lead_status: none
+```
+
+- A newly created microsite is assumed to have already received its first
+  lead. Therefore, `first_lead_status` defaults to `received`.
+- `none` means that no lead has yet been received for that lead slot.
+- Use `contractor-assigned` only after a contractor has been assigned.
+- Use `contractor-lost` only after a previously assigned contractor is no
+  longer active or the assignment has ended.
+- `first_lead_status` and `second_lead_status` are independent of
+  `microsite_status`.
+- Do not infer a lead status from the microsite status; update only the field
+  that actually changed.
+- When contractor information changes, update the relevant contractor fields
+  and record the change in the Contractor history table.
+- When `microsite_status` changes to `contractor-assigned`,
+  `contractor_name`, `contractor_contact`, and `contractor_assigned_date`
+  must be completed.
+- When `microsite_status` changes to `contractor-lost`,
+  `contractor_lost_date` must be completed.
+- When a contractor is lost, retain the existing contractor name and contact
+  information for historical reference; do not clear those fields.
+
+### Microsite lead tracking
+
+Every `type: microsite-brief` page must include a `## Lead tracking` section
+after its content brief.
+
+```md
+## Lead tracking
+
+Current status:
+
+- Microsite status: `no-contractor`
+- First lead: `received`
+- Second lead: `none`
+- Assigned contractor: none
+
+### Lead history
+
+| Date | Event | Details | Source |
+|---|---|---|---|
+| YYYY-MM-DD | Microsite created | Default status set to `no-contractor`; first lead recorded as `received`; second lead set to `none`. |  |
+
+### Contractor history
+
+| Date | Event | Contractor | Details |
+|---|---|---|---|
+```
+
+Rules:
+
+- Append new events; do not overwrite or delete historical rows.
+- Use one row per status change.
+- Use ISO dates: `YYYY-MM-DD`.
+- Link to the raw source, client instruction, or pipeline file that caused
+  the change where applicable.
+- If a contractor is assigned, update the frontmatter and add a
+  contractor-history row.
+- If a contractor is lost, set `microsite_status: contractor-lost`, complete
+  `contractor_lost_date`, and add a contractor-history row.
+- Do not change `first_lead_status` or `second_lead_status` after creation
+  unless the user reports an actual lead event.
+- Exception: a newly created microsite defaults to
+  `first_lead_status: received`, because the first lead is considered
+  received at microsite creation.
+- The first and second leads are separate lead slots. Do not overwrite first-lead
+  history when recording a second lead.
+
 ## 6. Operations
 
 Start every entry in `wiki/log.md` with a greppable header:
 
 `## [YYYY-MM-DD] <op> | <short title> [| agent: <agent-or-platform>]`
 
-where `<op>` is one of `ingest`, `query`, `lint`, `onboard`, or `brief`.
+where `<op>` is one of `ingest`, `query`, `status`, `lint`, `onboard`, or
+`brief`.
+
+Example:
+
+```md
+## [2026-12-02] status | Emergency plumber Scarborough — first lead responded | agent: Claude
+```
 
 ### Ingest
 Triggered when the user adds something to `raw/` (or pastes/describes something
@@ -146,6 +249,34 @@ Triggered when the user asks a question.
    synthesis is worth filing back as a new or updated wiki page — that's how the
    wiki compounds instead of re-deriving the same answer next time.
 
+### Status
+Triggered when the user reports a change in a microsite's lead, contractor,
+or overall status.
+
+1. Identify the affected microsite page:
+   `wiki/clients/<client-slug>/microsites/<microsite-slug>.md`.
+2. Re-read the page and its current frontmatter before editing.
+3. Update only the fields that actually changed.
+4. Append a dated row to **Lead history** for a lead-status change.
+5. Append a dated row to **Contractor history** for a contractor assignment,
+   replacement, or loss.
+6. Update the page's `updated` field.
+7. Append an entry to `wiki/log.md` using the `status` operation.
+8. If the change conflicts with an existing status or creates an unclear
+   sequence, ask the user before writing.
+
+Valid status values:
+
+- `microsite_status`: `no-contractor`, `contractor-assigned`, `contractor-lost`
+- `first_lead_status`: `none`, `received`, `responded`, `closed`, `lost`
+- `second_lead_status`: `none`, `received`, `responded`, `closed`, `lost`
+
+Default for a newly created microsite:
+
+- `microsite_status: no-contractor`
+- `first_lead_status: received`
+- `second_lead_status: none`
+
 ### Lint
 Run periodically, or when asked ("lint the wiki", "check <client> for gaps"):
 1. Look for contradictions between pages (e.g. `keywords.md` targets a keyword
@@ -161,9 +292,11 @@ Run periodically, or when asked ("lint the wiki", "check <client> for gaps"):
 8. Check for archived pages still presented as active in `wiki/index.md`.
 9. Check for pages that cite `raw/` sources that no longer exist at the
    listed path.
-10. Report findings to the user rather than silently "fixing" them, unless the fix
+10. Check microsite pages whose frontmatter lead or contractor status has no
+    matching dated row in its Lead tracking history.
+11. Report findings to the user rather than silently "fixing" them, unless the fix
     is unambiguous (e.g. adding a missing index.md entry).
-    
+
 ## 7. Onboarding a new client
 
 1. Create `raw/clients/<client-slug>/` and `wiki/clients/<client-slug>/`.
@@ -175,6 +308,9 @@ Run periodically, or when asked ("lint the wiki", "check <client> for gaps"):
    `microsites/<slug>.md` (content brief conforming to
    `templates/schemas/microsite-brief.schema.json`) that a template in `templates/`
    can be built from.
+5. When creating a new microsite page, log the creation using the `brief`
+operation, not `status`. Use `status` only for subsequent lead, contractor,
+or microsite-status changes.
 
 ## 8. Deliverables this wiki exists to produce
 
@@ -183,6 +319,8 @@ Run periodically, or when asked ("lint the wiki", "check <client> for gaps"):
   or split into `competitors/` + a checklist section if it gets long.
 - Microsite content briefs/outlines that feed `templates/` → `microsites/<slug>.md`,
   conforming to `templates/schemas/microsite-brief.schema.json`.
+- Microsite lead and contractor tracking → status fields and dated history in
+  `wiki/clients/<client-slug>/microsites/<microsite-slug>.md`.
 
 When producing any of these, always link back to the wiki pages (and ultimately raw
 sources) the recommendation is based on — no unsourced claims about a competitor or
@@ -214,8 +352,8 @@ habits, or general SEO advice for these rules.
 ### Concurrent use
 
 - Do not make concurrent writes to this repository.
-- Run only one ingest, query, lint, onboarding, or content-brief operation
-  at a time.
+- Run only one `ingest`, `query`, `status`, `lint`, `onboard`, or `brief`
+  operation at a time.
 - Do not run two agents’ ingest jobs, bulk edits, or lint passes against
   the same wiki simultaneously.
 - If this repository is version-controlled with Git and a merge conflict
@@ -262,6 +400,8 @@ habits, or general SEO advice for these rules.
   resolve correctly.
 - Ensure every new page is linked from `wiki/index.md` or another reachable
   wiki page.
+- When a microsite lead or contractor status changes, verify that the
+  relevant dated history row was added.
 - At the end of the operation, report:
   - Files created, updated, renamed, archived, or merged
   - A concise summary of what changed and why
