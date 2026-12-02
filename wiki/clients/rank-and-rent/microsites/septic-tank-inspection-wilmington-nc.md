@@ -5,7 +5,7 @@ status: active
 updated: 2026-12-02
 sources: [raw/clients/rank-and-rent/2026-11-29-septic-tank-inspection-wilmington-nc-lead-1.md]
 microsite_status: no-contractor
-first_lead_status: received
+first_lead_status: responded
 second_lead_status: none
 contractor_name: ""
 contractor_contact: ""
@@ -64,7 +64,7 @@ three of ~40 pages are listed; `h1` left blank where not checked.
 Current status:
 
 - Microsite status: `no-contractor`
-- First lead: `received`
+- First lead: `responded`
 - Second lead: `none`
 - Assigned contractor: none
 
@@ -73,6 +73,7 @@ Current status:
 | Date | Event | Details | Source |
 |---|---|---|---|
 | 2026-12-02 | Microsite created | Default status set to `no-contractor`; first lead recorded as `received` (submitted 2026-11-29 18:54 EST by Lyndsay S.: perc test on a ~1-acre lot in Boiling Spring Lakes, NC, wants best price); second lead set to `none`. | [raw lead capture](../../../../raw/clients/rank-and-rent/2026-11-29-septic-tank-inspection-wilmington-nc-lead-1.md) |
+| 2026-12-02 | First lead: `received` → `responded` | User reported "the lead responded" after the reply to lead 1 (phone, address, timeline questions). | User instruction in chat, 2026-12-02 |
 
 ### Contractor history
 

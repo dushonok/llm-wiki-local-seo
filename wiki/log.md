@@ -1241,3 +1241,7 @@ Pages touched: [[framework/seo-fundamentals/content-optimization.md]], [[framewo
 ## [2026-12-02] ingest | Omega indexing conflict resolved — keep ~5/day drip | agent: Claude
 Follow-up to the Calls 62–64 ingest. User decided microsite citation/profile URLs keep the ~5/day Omega drip. The Step 4 callout in external-seo-microsite-tactics was changed from "needs review" to "resolved"; Jesse's Call #63 all-at-once + rerun advice is kept as a recorded alternative. directory-strategy unchanged.
 Pages touched: [[framework/external-seo-microsite-tactics.md]], [[log.md]]; raw: Community Call 63
+
+## [2026-12-02] status | Septic tank inspection Wilmington NC — first lead responded | agent: Claude
+User reported the lead responded. `first_lead_status`: `received` → `responded`; Lead history row added. Microsite and contractor status unchanged (`no-contractor`).
+Pages touched: [[clients/rank-and-rent/microsites/septic-tank-inspection-wilmington-nc.md]], [[log.md]]
