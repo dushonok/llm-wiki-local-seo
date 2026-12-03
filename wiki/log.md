@@ -1245,3 +1245,7 @@ Pages touched: [[framework/external-seo-microsite-tactics.md]], [[log.md]]; raw:
 ## [2026-12-02] status | Septic tank inspection Wilmington NC — first lead responded | agent: Claude
 User reported the lead responded. `first_lead_status`: `received` → `responded`; Lead history row added. Microsite and contractor status unchanged (`no-contractor`).
 Pages touched: [[clients/rank-and-rent/microsites/septic-tank-inspection-wilmington-nc.md]], [[log.md]]
+
+## [2026-12-02] query | Local SEO scoring of 28 Québec food artisans (prospect list) | agent: Claude
+User asked for "how bad" scores (higher = worse) for 28 Montréal/Québec gourmet-food brands. Rubric from [[framework/five-pillar-local-seo-framework.md]] (Pillar 1–3 site checks, Pillar 2 entity/NAP/schema, GBP presence). Data: homepage fetch (title, meta, H1, JSON-LD types, tel link, city mentions, word count), DataForSEO Business Listings + `my_business_info/live` for GBP, `backlinks/bulk_ranks` for domain rank, `on_page/instant_pages` for kayanouquebec.ca (blocked direct fetch). Results given in chat only; no client pages created (none onboarded). Patterns across the set: only sukchoco.com ships LocalBusiness schema; almost no site has a click-to-call phone; ~15 of 28 have no GBP found; 3 are Instagram-only. "No GBP found" = no result for brand + Montréal on DataForSEO, so confirm in Maps before pitching.
+Pages touched: [[log.md]]
