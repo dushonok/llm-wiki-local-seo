@@ -1285,3 +1285,7 @@ Pages touched: [[log.md]]
 ## [2026-12-04] query | Rose Céramique found inside the Studio Bloom GBP | agent: Claude
 User said Rose Céramique holds events at Studio Bloom, 5555 avenue de Gaspé. A DataForSEO lookup found a claimed GBP named "Studio Bloom (Bloom Club & Rose Céramique)", 5555 Av. de Gaspé Local 207, Montréal QC H2T 2A3, category Event organizer, phone +1 438-488-9274, website bloomclubmontreal.com, 4 photos, no reviews, open Mon–Fri 9–18. Its description calls the studio Rose Céramique's place of creation. roseceramique.com gives the studio as "5555 avenue de Gaspé au Mile-End" (no suite number, no phone). Rescored Rose Céramique 58 → 38 (GBP now counts as weak instead of missing). Its pro bono offer changes from "GBP setup" to working on the existing shared profile plus the website. Open questions for the owner: who runs Studio Bloom, and whether Rose Céramique is meant to be a separate business. The combined two-brand name may not meet Google's naming rules; not checked yet, because the guideline summary we read didn't cover names.
 Pages touched: [[log.md]]
+
+## [2026-12-04] query | MTLA Studio GBP link confirmed as the listing already in the table | agent: Claude
+User sent a Maps link for MTLA Studio. It resolves to CID 7992610068057320835, the same listing found on 2026-12-04 (service-area profile, no street address, phone +1 514-825-6252, 6 photos, no reviews). No change to its score (18) or offer.
+Pages touched: [[log.md]]
