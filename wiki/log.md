@@ -1289,3 +1289,7 @@ Pages touched: [[log.md]]
 ## [2026-12-04] query | MTLA Studio GBP link confirmed as the listing already in the table | agent: Claude
 User sent a Maps link for MTLA Studio. It resolves to CID 7992610068057320835, the same listing found on 2026-12-04 (service-area profile, no street address, phone +1 514-825-6252, 6 photos, no reviews). No change to its score (18) or offer.
 Pages touched: [[log.md]]
+
+## [2026-12-04] query | Pro bono offers remapped to GBP optimization / GBP creation / website | agent: Claude
+User clarified the pro bono offer: local SEO, meaning GBP optimization or creation, plus website optimization. Regrouped all 77 businesses from the three lists (28 food, 17 artists, 32 craft): 16 get GBP optimization + website (an existing, eligible GBP); 8 have an existing GBP whose eligibility needs checking before any GBP work; 10 get website work, with GBP creation only if they confirm in-person contact or their own delivery; 25 get website only; 17 have no website and no GBP, so ask first; KIBLIND (Lyon, France) is out of scope. None qualifies outright for GBP creation now that Rose Céramique turned out to be in the shared Studio Bloom profile.
+Pages touched: [[log.md]]
