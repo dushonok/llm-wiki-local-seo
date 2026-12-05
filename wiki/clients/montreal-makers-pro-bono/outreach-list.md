@@ -97,6 +97,31 @@ Nothing to optimize yet; a GBP is only possible if they meet customers in person
 
 ---
 
+## Market pitch script (FR, in person)
+
+Written 2026-12-05 for the Christmas market. Adapted from the French call skeleton in [[montreal-maps-cold-outreach.md#french-call-skeleton-alignment--multi-gbp]] (one concrete finding, plain words, flexible next step). Wording is a draft, not sourced advice. Buy something first; pitch only when no customer is waiting. Say "vous" by default; switch to "tu" if they do.
+
+**1. Opener (after the purchase, ~20 s)**
+> Merci! J'adore [l'objet acheté]. Petite question : vos clients vous trouvent surtout ici, dans les marchés, ou aussi sur Google?
+
+**2. Offer (~30 s) — pick the line for their group**
+> Je fais du référencement local pour les artisans d'ici. Cet hiver, j'aide quelques créateurs montréalais **gratuitement**. J'ai regardé votre [site / fiche Google] et j'ai remarqué une chose : **[constat précis, tiré du tableau ci-dessus]**.
+
+- **Groupe 1** (fiche + site): « Votre fiche Google existe, mais [ex. : elle renvoie vers myshopify / elle n'a que 3 photos / pas encore d'avis]. On peut l'améliorer, et votre site aussi. »
+- **Groupes 2–3** (fiche à vérifier / à créer): « Avant de toucher à Google, une question : est-ce que des clients viennent chez vous, à un atelier ou sur rendez-vous? Ou est-ce que vous livrez vous-même dans le coin? » *(Note the answer — it decides GBP eligibility.)*
+- **Groupe 4** (site seulement): « Votre site pourrait mieux ressortir quand on cherche [produit] à Montréal. Il y a quelques corrections simples. »
+- **Groupe 5** (ni site ni fiche): « Est-ce que vous rencontrez des clients ailleurs qu'aux marchés? Ça me dira si une fiche Google est possible pour vous. »
+
+**3. Next step (~10 s)**
+> Je ne veux pas vous déranger pendant le marché. Je vous laisse ma carte : je peux vous envoyer un petit résumé par courriel cette semaine. C'est quoi la meilleure adresse?
+
+**If they say "pas intéressé(e)":**
+> Aucun problème, merci et bon marché! *(Leave the card, move on.)*
+
+**Avoid:** "SEO", "marketing numérique", "agence" as the opening words (lesson from [[montreal-maps-cold-outreach.md]]); promising rankings; criticizing their site in front of customers.
+
+**Right after each stall, note:** name, answers to the eligibility questions (signage, customer visits, own delivery), email, interest level → send to the agent to update this page.
+
 ## How to use it
 
 - **Group 1:** offer the full package (GBP + website) right away.

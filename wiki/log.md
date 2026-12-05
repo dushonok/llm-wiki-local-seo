@@ -1317,3 +1317,7 @@ Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[index.md
 ## [2026-12-05] query | Which market day and time to approach the makers | agent: Claude
 User asked which of the two weekend market days is better for approaching the businesses on [[clients/montreal-makers-pro-bono/outreach-list.md]], and when. The wiki has no source on in-person outreach timing (searched framework/ and the outreach pages), so the answer was given in chat as general reasoning, labeled unsourced, and not filed as a wiki claim: use Saturday to scout and say hello briefly, have the real conversations on Sunday in the quieter windows (first hour after opening, mid/late afternoon), avoid the midday rush, and buy something small. Open question: the market's name, dates and hours (not given).
 Pages touched: [[log.md]]
+
+## [2026-12-05] query | French market pitch script | agent: Claude
+User asked for a short French pitch script for the Christmas market. Added a "Market pitch script (FR, in person)" section to [[clients/montreal-makers-pro-bono/outreach-list.md]]: opener after buying something, the free offer with one concrete finding from the table, a line per group (groups 2, 3 and 5 ask the GBP eligibility questions), next step = card + email summary, what to avoid. Adapted from the French call skeleton in [[framework/montreal-maps-cold-outreach.md]]; the wording itself is a draft, not sourced advice.
+Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
