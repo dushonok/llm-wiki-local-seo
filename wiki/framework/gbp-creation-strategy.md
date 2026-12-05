@@ -1,9 +1,11 @@
 ---
 type: framework
 client: none
-status: active
-updated: 2026-11-23
+status: needs-review
+updated: 2026-12-05
 sources:
+  - "raw/framework/2026-12-05 Google Business Profile Help - Guidelines for representing your business on Google.md"
+  - "raw/framework/2026-12-05 Google Business Profile Help - Manage your service areas for service-area and hybrid businesses.md"
   - "raw/framework/How to create GBP according to Blair (off-record) - 2026-10-12 - Rank Expand Academy.md"
   - "raw/framework/community call 61 - Scaling AI SEO, Sticky Clients - 🎙️ The Call Vault · AI SEO Rank Expand Academy.md"
   - "raw/framework/Community Call 44 - Getting Mentioned Is the Game - 🎙️ The Call Vault · AI SEO Rank Expand Academy 1.md"
@@ -14,6 +16,52 @@ sources:
 **Purpose:** Google Business Profile (GBP) creation methods for building local presence when a business has no existing profile, or when setting up R&R microsites.
 
 **Caveat:** These methods work because Google treats business identity primarily through NAP (name, address, phone) matching. Abuse carries risk — use responsibly.
+
+
+**Conflict flag (2026-12-05):** Google's own guidelines (section below) conflict with parts of Methods 1 and 2 on this page. Both are kept as recorded; see [Conflicts with the community methods](#conflicts-with-the-community-methods). Status set to `needs-review` until the user decides how to handle them.
+
+---
+
+## Google's official rules (Business Profile Help, captured 2026-12-05)
+
+Source: Google's "Guidelines for representing your business on Google" (support.google.com/business/answer/3038177) and "Manage your service areas for service-area & hybrid businesses" (answer/9157481), saved in `raw/framework/` on 2026-12-05. Everything in this section is Google's wording, condensed; our own readings are marked *Our reading*.
+
+### Who can have a profile
+
+- A business qualifies if it **has a physical location customers can visit**, or **travels to customers where they are** (visits or delivers directly).
+- **Storefront:** the address is shown; the business must keep **permanent fixed signage** with its name at that address.
+- **Service-area business (SAB):** visits or delivers to customers but does not serve them at its address. It must **hide its address**, can have **only one profile** for the whole area, and the area should stay within **about 2 hours' drive** of its base. Up to **20 service areas**, set by city, postal code or other area (no radius).
+- **Hybrid:** serves customers at its address *and* visits/delivers to them. The address must be staffed and able to receive customers during the stated hours. **Without permanent on-site signage it is not eligible as a storefront** and should be listed as a service-area business.
+- **Not eligible:** virtual offices (a rented mailing address the business doesn't operate from), P.O. boxes or remote mailboxes. A **co-working** office only qualifies with clear signage, customers received during business hours, and the business's own staff on site.
+- Businesses selling **age-restricted** products (alcohol, cannabis, weapons) need a storefront; they can't be SAB-only.
+- *Our reading:* the pages don't mention market/fair-only sellers, mail-order shipping, or makers who only sell through other retailers. Treating these as not eligible is our interpretation, not Google's wording.
+
+### Business name
+
+- The name must be the **real-world name**, as used consistently on the storefront, website, stationery and as known to customers.
+- Not allowed in the name (can lead to suspension): marketing taglines, store codes, ®/™, all-caps words, hours, phone numbers or URLs, service/product keywords, location information, **containment information** (e.g. "Geek Squad (inside Best Buy)"), and repeated bilingual names.
+- Special characters (e.g. `&`, `/`, `@`) or legal terms (LLC, Inc) are only allowed with **real-world proof** (signage, business cards, invoices) that consistently shows them as part of the name.
+- **Two or more brands at one location:** do **not** combine the brand names into one profile (not acceptable: "KFC / Taco Bell"). Pick one brand's name; if the brands operate independently, each may have its own profile at that location.
+
+### Other fields
+
+- **One profile per business**, and no more than one profile per location, in one account or several.
+- **Categories:** as few as possible, as specific as possible; complete "this business *is* a…", not "has a…". No categories used as keywords or belonging to a business inside/around yours.
+- **Description:** no links of any kind, no promotions or prices ("Everything on sale, -50%"), no gimmicky characters.
+- **Phone/website:** must connect to that location and be under the business's direct control; no numbers or URLs that redirect elsewhere (including social pages); no premium numbers.
+- **Hours:** regular customer-facing hours. Businesses with varied schedules (e.g. classes) or **appointment-only** businesses shouldn't list hours. Seasonal businesses set regular hours in season and can mark themselves **temporarily closed** off-season.
+- **Food:** co-located food brands need separate permanent signage and show the address only if they offer pickup to all customers. Delivery-only brands need distinct branded packaging and a distinct website, and must hide the address and set service areas.
+- **Products:** retail businesses in Canada (and the US, UK, IE) can show in-store products via the Product Editor or a Point-of-Sale connection; regulated products (alcohol, tobacco, supplements, etc.) aren't allowed.
+- **Rebranding:** a minor name change keeps the profile; a real name change means closing the old profile and creating a new one.
+- **Managing for a client:** third parties must have the owner's consent (stated for menu URLs).
+
+### Conflicts with the community methods
+
+These are recorded, not resolved. The community advice below is preserved as written.
+
+1. **Method 2 (clone + name/address swap)** creates a second profile using another business's name. Google allows one profile per business and one per location, and requires the real-world name. *Conflict:* Google's rules don't allow this method at all; the page below rates its risk as medium–high.
+2. **Method 1 for your own microsites** ("use your address + microsite phone number"). Google requires the profile to be at the business's actual location, with signage if the address is shown, or a hidden address for a real service-area business. *Conflict:* a microsite with no real business at that address doesn't meet these rules, however sparingly it's done.
+3. **Service-area vs storefront (Call #61)** — "shown address generally ranks stronger than pure SAB when legitimately available". *Consistent* with Google, as long as the address meets the signage and staffing rules above.
 
 ---
 
