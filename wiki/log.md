@@ -1361,3 +1361,7 @@ Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
 ## [2026-12-05] query | Retro-Spection pitched at the market | agent: Claude
 User pitched Retro-Spection in person; contact's name possibly Amélie (unconfirmed). Response: unsure, but promised to consider. Added an Outreach log row in [[clients/montreal-makers-pro-bono/outreach-list.md]]; group (2) and score (35) unchanged; eligibility questions still open.
 Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
+
+## [2026-12-05] query | Montreal Gift Shop pitched — physical store confirmed, no capacity now | agent: Claude
+User pitched Montreal Gift Shop's owner at the market. She has a physical location (answers the group-3 question; likely eligible for a storefront GBP if signed and open to customers) but can't grow the business now because her print shop keeps her busy. User wants to visit the store later. Row and Outreach log updated in [[clients/montreal-makers-pro-bono/outreach-list.md]]; status "not now (capacity)"; score (47) unchanged.
+Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
