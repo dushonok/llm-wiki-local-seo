@@ -49,7 +49,6 @@ General SEO/local SEO knowledge, not tied to a client.
 - [client-selection-filters.md](framework/client-selection-filters.md) — 4 filters to pick clients that stick (expertise respect, review count, volume capacity, niche leverage)
 - [sales-and-lead-generation.md](framework/sales-and-lead-generation.md) — 6 approaches + microsite rental short-email structure (low first month, month-to-month), threat-education positioning (lead-gen/fake-site competitors, WHOIS/SERP checks, Blair garage-door video frame), human touch, Maps prospecting, free-trial close, cold email copy, Reddit lead monitoring
 - [montreal-maps-cold-outreach.md](framework/montreal-maps-cold-outreach.md) — Nov 2026 Maps field playbook: prospect filters (offline site, KRP-style misalignment, multi-GBP Couvreur de l'Ouest, skip nationals), FR pitch skeleton, receptionist hang-up rule, prospect log with follow-up status
-- [montreal-makers-pro-bono-outreach.md](framework/montreal-makers-pro-bono-outreach.md) — Dec 2026 pro bono outreach list: 77 Montréal makers (food, artists, craft/gift) scored and grouped by offer (16 GBP + website, 8 eligibility check, 10 GBP creation if eligible, 25 website only, 17 ask first, 1 out of scope)
 - [client-retention-strategies.md](framework/client-retention-strategies.md) — Relationship strength, visible work proof, service intertwining for long-term retention
 - [grey-hat-tactics-and-risks.md](framework/grey-hat-tactics-and-risks.md) — CTR tools (TrafficDominator), GBP driving/route signals (SEO NEO cited), suspension risks; prefer Pillar 2 & 4; contest #2 black-hat debate; AI-text "humanizing" method vs. evidence that thin content, not AI authorship, lost traffic
 
@@ -89,6 +88,9 @@ General SEO/local SEO knowledge, not tied to a client.
   - [bonjourlebonheur-nina-peret.md](clients/tipicita-kinesio/competitors/bonjourlebonheur-nina-peret.md) — Nina Peret, lowest review volume of the four, low priority
 - [recommendations.md](clients/tipicita-kinesio/recommendations.md) — top open recommendation: fix stale `LocalBusiness` schema on homepage still listing old Eysines address
 - [90-day-plan.md](clients/tipicita-kinesio/90-day-plan.md) — phased execution tracker (Oct 8 2026 – Jan 6 2027): Wk1-2 NAP/schema fixes → Wk3-6 on-page signals → Wk7-10 content/coach-de-vie push → Wk11-13 measure
+
+### montreal-makers-pro-bono
+- [outreach-list.md](clients/montreal-makers-pro-bono/outreach-list.md) — not one client: Dec 2026 pro bono outreach list: 77 Montréal makers (food, artists, craft/gift) scored and grouped by offer (16 GBP + website, 8 eligibility check, 10 GBP creation if eligible, 25 website only, 17 ask first, 1 out of scope)
 
 <!--
 Template for a new client block once one exists:

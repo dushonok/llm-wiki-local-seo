@@ -1,12 +1,14 @@
 ---
-type: framework
-client: none
+type: client-profile
+client: montreal-makers-pro-bono
 status: active
 updated: 2026-12-05
 sources: []
 ---
 
 # Montréal makers — pro bono local SEO outreach list (Dec 2026)
+
+**Where this lives:** not one client. Like `rank-and-rent`, the slug `montreal-makers-pro-bono` groups prospects for client acquisition (moved here from `wiki/framework/` on 2026-12-05 at the user's request). When a business agrees to work together, onboard it under its own slug (AGENTS.md §7) and link it from here.
 
 **What this is:** the outreach list for the user's December 2026 pro bono local SEO offer to Montréal-area makers (food artisans, artists, craft and gift makers, many of whom sell at Christmas markets). The offer is **GBP optimization or creation + website optimization**. 77 businesses from three prospect lists (28 food, 17 artists, 32 craft/gift) are grouped by what can actually be offered to each.
 
