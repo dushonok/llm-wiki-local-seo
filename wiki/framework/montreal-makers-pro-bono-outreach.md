@@ -50,7 +50,7 @@ They have a GBP, but nothing shows customers visiting or the business delivering
 | Le secret de baba | Food | 40 | Pickup location and delivery method unknown; pin west of the Québec–Ontario border |
 | Les Emballages Sac en Vrac Inc. | Craft | 38 | Online and retailers only; pin in the US Midwest |
 | BlooCreations | Craft | 35 | Meets customers at markets only |
-| Retro-Spection | Craft | 35 | Markets only; shares an identical pin with BlooCreations |
+| Retro-Spection | Craft | 35 | Has a service-area GBP (address hidden); shares an identical pin with BlooCreations. User (2026-12-05): sometimes holds events at their home location. Occasional events alone don't fit either type: a service-area profile needs them to visit or deliver to customers; showing the address needs permanent signage and customers received there (by appointment is OK, then no hours). Ask: signage at home? customers by appointment? own local delivery? |
 | Ambre Studio | Craft | 33 | Empty profile, pin at a default point in Nunavut; where are its candle workshops held? |
 | SoulCurryArt | Artists | 27 | Shows a residential address |
 | Coton corail | Craft | 27 | Online and retailers only; no location on the profile |
