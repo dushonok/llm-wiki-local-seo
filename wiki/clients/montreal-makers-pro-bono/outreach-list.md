@@ -79,7 +79,7 @@ No GBP yet, but a possible basis for one. Ask the question in the first message.
 
 They sell by shipping, through retailers or at markets, and don't qualify for a GBP on current evidence.
 
-- **Food:** MTL Preserves (66), Biscuiterie Milarôm (60), Mese Goods (60), Ye's Jerky (57), Kayanou Québec (57), Chocolats Chauds SÜK (55), Thés du Nord (43)
+- **Food:** MTL Preserves (66), Biscuiterie Milarôm (60), Mese Goods (60), Ye's Jerky (57; [yesjerky.ca](https://yesjerky.ca/fr)), Kayanou Québec (57), Chocolats Chauds SÜK (55), Thés du Nord (43)
 - **Artists:** Photographie Mark Quinsey Photography (67), Cathy Faucher illustration (65), Its Funny Howww (63), Ivna Lins (58), Paper and Rice Co. (47), Veni Etiam Photographie (47)
 - **Craft:** Banfill Ceramics (73), mrs. gaumont (73), MR Poterie (70), Oli+Mimi (70), Dark Capucine (68), Atelier Mugd (67), OOAK by Sarah (66), Edit Shoppe (65), Wild Pitch Designs (55), Eggnog Shop (50), FunSci Books (49), Brodé Serré (30)
 

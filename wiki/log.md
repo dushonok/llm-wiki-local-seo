@@ -1337,3 +1337,7 @@ Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
 ## [2026-12-05] query | Cookine GBP not found on Google Maps | agent: Claude
 User couldn't find Cookine's GBP on Google Maps. The earlier listing (4551 Rue de Rouen, Montréal H1V 0C2, pickup only, 58 reviews) came from the DataForSEO Business Listings database, last updated between 2026-07 and 2026-12, not from a live lookup, so it may be stale (profile removed, suspended, or renamed). Conflict between the earlier data and the user's search: both kept; row in [[clients/montreal-makers-pro-bono/outreach-list.md]] marked "GBP unconfirmed". Group not changed (still 1) until the listing is checked; if none exists, Cookine moves to group 3. Couldn't verify: this session's network allows only support.google.com. Cookine's website domain is also not recorded anywhere reachable (food list scored 2026-12-02 in an earlier session).
 Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
+
+## [2026-12-05] query | Ye's Jerky website recorded | agent: Claude
+User asked about the dried-meat business they liked at the market: Ye's Jerky (food, group 4, score 57, no GBP found). Its domain wasn't recorded anywhere reachable; user supplied it: https://yesjerky.ca/fr. Added to its entry in [[clients/montreal-makers-pro-bono/outreach-list.md]]. Site not re-checked (this session's network allows only support.google.com).
+Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
