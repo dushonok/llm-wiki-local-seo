@@ -1,0 +1,109 @@
+---
+type: framework
+client: none
+status: active
+updated: 2026-12-05
+sources: []
+---
+
+# Montréal makers — pro bono local SEO outreach list (Dec 2026)
+
+**What this is:** the outreach list for the user's December 2026 pro bono local SEO offer to Montréal-area makers (food artisans, artists, craft and gift makers, many of whom sell at Christmas markets). The offer is **GBP optimization or creation + website optimization**. 77 businesses from three prospect lists (28 food, 17 artists, 32 craft/gift) are grouped by what can actually be offered to each.
+
+**Traceability:** the three prospect lists the user supplied are **not saved in `raw/`**, so `sources` is empty. Scores and findings come from the chat sessions recorded in [[log.md]] (2026-12-02 to 2026-12-05 `query` entries), using homepage fetches and DataForSEO lookups (Business Listings, `my_business_info/live`, `backlinks/bulk_ranks`). None of these businesses is onboarded; no client pages exist.
+
+**Score:** 0–100, **higher = worse** local SEO. Fixed rubric based on [[five-pillar-local-seo-framework.md]] (site checks, entity/NAP/schema, GBP presence).
+
+**GBP eligibility:** based on Google's rules in [[gbp-creation-strategy.md#googles-official-rules-business-profile-help-captured-2026-12-05]]: a business needs a place customers visit (with permanent signage if the address is shown) or must visit/deliver to customers itself. Working on an ineligible profile risks suspension.
+
+---
+
+## 1. GBP optimization + website — offer now (16)
+
+They already have a GBP and qualify for one.
+
+| Business | List | Score | Notes |
+|---|---|---|---|
+| Fermette des Herbes Chouettes | Food | 55 | GBP links to myshopify.com, 0 reviews; farm is seasonal |
+| Le Port de l'Inde | Food | 48 | Good GBP, weak site |
+| Rose Céramique | Craft | 38 | Shared profile "Studio Bloom (Bloom Club & Rose Céramique)", 5555 Av. de Gaspé Local 207; the combined name breaks Google's naming rules (see log 2026-12-05). Ask who runs Studio Bloom, whether Bloom Club is separate, and what the signage says |
+| Creations Li | Craft | 30 | 9 reviews; site H1 is only the logo; studio visits by appointment |
+| Cookine | Food | 28 | |
+| Heart of (stained) glass | Craft | 27 | Site still says "French site under construction" |
+| Bayard Royal | Food | 25 | GBP is in Laval; the site never names Laval |
+| Allo Simonne | Food | 22 | Postal code differs by source (H2G 2H3 vs H2G 2H4) |
+| Choco de Léa | Food | 22 | |
+| La ferme du loup | Food | 22 | |
+| Les Sauces Piquantes MTHELL | Food | 22 | Only 3 photos |
+| Vases Vivants | Craft | 22 | |
+| MTLA Studio | Artists | 18 | Service-area profile, no reviews; murals at client sites |
+| Taille & Retailles | Craft | 18 | Light site work |
+| Les Ah! de Line | Food | 15 | Light site work |
+| La pincée | Food | 15 | Light site work |
+
+## 2. Website now; GBP work only after an eligibility check (8)
+
+They have a GBP, but nothing shows customers visiting or the business delivering itself.
+
+| Business | List | Score | Question / doubt |
+|---|---|---|---|
+| Le secret de baba | Food | 40 | Pickup location and delivery method unknown; pin west of the Québec–Ontario border |
+| Les Emballages Sac en Vrac Inc. | Craft | 38 | Online and retailers only; pin in the US Midwest |
+| BlooCreations | Craft | 35 | Meets customers at markets only |
+| Retro-Spection | Craft | 35 | Markets only; shares an identical pin with BlooCreations |
+| Ambre Studio | Craft | 33 | Empty profile, pin at a default point in Nunavut; where are its candle workshops held? |
+| SoulCurryArt | Artists | 27 | Shows a residential address |
+| Coton corail | Craft | 27 | Online and retailers only; no location on the profile |
+| Inspiration gourmande | Food | 22 | Service-area profile; does it deliver or travel to customers? |
+
+## 3. Website now; GBP creation only if they qualify (10)
+
+No GBP yet, but a possible basis for one. Ask the question in the first message.
+
+| Business | List | Score | Question |
+|---|---|---|---|
+| Chocolat comme ça | Food | 65 | Who does local deliveries? (Pickup at partner store Multi-CAUS doesn't count) |
+| Stirjoy | Food | 55 | Own delivery, or courier only? |
+| Chocolat Dicitte | Food | 54 | Any shop or studio customers can visit? |
+| Dums Coffee | Food | 47 | Site has a map link; is there a café? |
+| Mielbrut | Food | 47 | Is the Lachine pickup point a fixed place customers come to? |
+| Mauve bonbon | Food | 42 | Where is the curbside pickup? (Deliveries go by courier) |
+| Mylbois | Craft | 57 | Any studio visits? |
+| Montreal Gift Shop | Craft | 47 | Is there a physical store? |
+| Jason Wasserman | Artists | 55 | Paints murals on site, but mostly through the En Masse collective |
+| The Cursed Raven | Artists | 48 | Do customers visit the Granby address? Is there signage? |
+
+## 4. Website only (25)
+
+They sell by shipping, through retailers or at markets, and don't qualify for a GBP on current evidence.
+
+- **Food:** MTL Preserves (66), Biscuiterie Milarôm (60), Mese Goods (60), Ye's Jerky (57), Kayanou Québec (57), Chocolats Chauds SÜK (55), Thés du Nord (43)
+- **Artists:** Photographie Mark Quinsey Photography (67), Cathy Faucher illustration (65), Its Funny Howww (63), Ivna Lins (58), Paper and Rice Co. (47), Veni Etiam Photographie (47)
+- **Craft:** Banfill Ceramics (73), mrs. gaumont (73), MR Poterie (70), Oli+Mimi (70), Dark Capucine (68), Atelier Mugd (67), OOAK by Sarah (66), Edit Shoppe (65), Wild Pitch Designs (55), Eggnog Shop (50), FunSci Books (49), Brodé Serré (30)
+
+## 5. Ask first — no website and no GBP (17)
+
+Nothing to optimize yet; a GBP is only possible if they meet customers in person.
+
+- **Food:** BiBzBap granola, Maison Maamoul, Produits Senoze (Instagram)
+- **Artists:** Anna Frangipani, Bookish By Andy, el buen rub, Ian MacLeod Art, Marylène Roy art et illustration (Etsy); The Mystic Leo (Linktree)
+- **Craft:** Aubergine Savons et Chandelles (marketplace page); Casa & Artz, Miya Candles, Pink Clémentine, Merlaumtl (Etsy); Knotty Plants, Knot Bad Knits (Instagram); Cosmos crochet QC (Linktree)
+
+## 6. Out of scope (1)
+
+- KIBLIND Atelier — Lyon, France.
+
+---
+
+## How to use it
+
+- **Group 1:** offer the full package (GBP + website) right away.
+- **Groups 2 and 3:** lead with website work and ask the eligibility question in the first message.
+- **GBP creation:** none of the 77 qualifies outright for a new profile yet; group 3 is where new profiles could come from.
+- When a business replies or agrees, record it in [[log.md]]; onboard it as a client (AGENTS.md §7) only once there is an agreement.
+
+## Related pages
+
+- [[gbp-creation-strategy.md]] — Google's eligibility and naming rules
+- [[five-pillar-local-seo-framework.md]] — scoring rubric basis
+- [[montreal-maps-cold-outreach.md]] — Montréal outreach playbook (trades)
