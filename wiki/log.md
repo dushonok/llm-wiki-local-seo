@@ -1365,3 +1365,7 @@ Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
 ## [2026-12-05] query | Montreal Gift Shop pitched — physical store confirmed, no capacity now | agent: Claude
 User pitched Montreal Gift Shop's owner at the market. She has a physical location (answers the group-3 question; likely eligible for a storefront GBP if signed and open to customers) but can't grow the business now because her print shop keeps her busy. User wants to visit the store later. Row and Outreach log updated in [[clients/montreal-makers-pro-bono/outreach-list.md]]; status "not now (capacity)"; score (47) unchanged.
 Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
+
+## [2026-12-05] query | Montreal Gift Shop — owner Shayne; print shop not a lead for now | agent: Claude
+User added: the owner is Shayne; she isn't looking to grow her print shop either until she hires help; very responsive and open. Row and Outreach log updated in [[clients/montreal-makers-pro-bono/outreach-list.md]]; status warm, not now (capacity).
+Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]

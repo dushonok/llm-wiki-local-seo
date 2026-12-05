@@ -71,7 +71,7 @@ No GBP yet, but a possible basis for one. Ask the question in the first message.
 | Mielbrut | Food | 47 | Is the Lachine pickup point a fixed place customers come to? |
 | Mauve bonbon | Food | 42 | Where is the curbside pickup? (Deliveries go by courier) |
 | Mylbois | Craft | 57 | Any studio visits? |
-| Montreal Gift Shop | Craft | 47 | Is there a physical store? **Answered 2026-12-05: yes, a physical location** (address not recorded) → likely eligible for a storefront GBP if it has permanent signage and receives customers. Woman-owned; the owner also runs a print shop. No capacity to grow right now |
+| Montreal Gift Shop | Craft | 47 | Is there a physical store? **Answered 2026-12-05: yes, a physical location** (address not recorded) → likely eligible for a storefront GBP if it has permanent signage and receives customers. Owner: **Shayne**; she also runs a print shop. No capacity to grow either business right now |
 | Jason Wasserman | Artists | 55 | Paints murals on site, but mostly through the En Masse collective |
 | The Cursed Raven | Artists | 48 | Do customers visit the Granby address? Is there signage? |
 
@@ -135,6 +135,7 @@ Append one row per contact; don't overwrite earlier rows.
 | 2026-12-05 | Rose Céramique / Studio Bloom | 1 | Owner's response to the pitch: neutral, not enthusiastic. User plans to take her ceramics class in January 2027. **Status: warm, revisit January 2027.** | Don't push now. Optional short thank-you with one free tip (e.g. the profile name). Bring up the profile/website offer again in person during the class in Jan 2027. |
 | 2026-12-05 | Retro-Spection | 2 | Christmas market: pitched in person. Contact's name possibly Amélie (user unsure). Lukewarm: not sure she's interested, but promised to consider it. Eligibility questions (signage at home, customers by appointment, own delivery) not reported. | Follow up in about a week by email/Instagram; confirm her name; lead with website work and ask the eligibility questions before any GBP work. |
 | 2026-12-05 | Montreal Gift Shop | 3 | Christmas market: pitched the owner (woman-owned). Honest answer: she can't grow the business right now because her print shop keeps her very busy. Confirmed a physical location. **Status: not now (capacity).** | User wants to visit the store at some point (note address, signage, hours). Revisit later; the print shop could also be a prospect. |
+| 2026-12-05 | Montreal Gift Shop (+ print shop) | 3 | Owner's name: Shayne. Not interested in growing the print shop either for now: she needs to hire help first. Very responsive and open. **Status: warm, not now (capacity).** | Keep in touch; revisit once she has hired help (ask about that when visiting the store). |
 
 ## How to use it
 
