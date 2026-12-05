@@ -1357,3 +1357,7 @@ Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
 ## [2026-12-05] query | Rose Céramique — neutral response; revisit at her class in January 2027 | agent: Claude
 User reported the owner's response to the pitch was neutral, not enthusiastic, and that the user plans to take her ceramics class in January 2027. Added an Outreach log row in [[clients/montreal-makers-pro-bono/outreach-list.md]]: status warm, revisit January 2027 in person; optional short thank-you with one free tip now.
 Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
+
+## [2026-12-05] query | Retro-Spection pitched at the market | agent: Claude
+User pitched Retro-Spection in person; contact's name possibly Amélie (unconfirmed). Response: unsure, but promised to consider. Added an Outreach log row in [[clients/montreal-makers-pro-bono/outreach-list.md]]; group (2) and score (35) unchanged; eligibility questions still open.
+Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
