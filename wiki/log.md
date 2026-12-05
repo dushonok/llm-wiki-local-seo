@@ -1329,3 +1329,7 @@ Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
 ## [2026-12-05] query | Mauve bonbon — card passed to the owner via the seller | agent: Claude
 User reported from the market: gave their card at the Mauve bonbon stall; the seller (not the owner) was happy and sent the card to the owner. Added an "Outreach log" table to [[clients/montreal-makers-pro-bono/outreach-list.md]] with this as its first row. Group (3) and score (42) unchanged; the eligibility question (where the curbside pickup is) is still open.
 Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
+
+## [2026-12-05] query | Chocolat comme ça — own delivery confirmed, offer passed to the owner's wife | agent: Claude
+User pitched Chocolat comme ça at the market. The man at the stall said they do their own deliveries, which answers the group-3 question: under Google's rules ([[framework/gbp-creation-strategy.md#who-can-have-a-profile]]) a business that delivers to customers itself qualifies for a service-area profile with the address hidden. Its site names Verdun, LaSalle and Ville-Émard (earlier session's fetch), which fit as service areas. Offer becomes GBP creation + website. He'll pass it to his wife, who handles marketing. Updated its row and added an Outreach log row in [[clients/montreal-makers-pro-bono/outreach-list.md]]; score (65) unchanged; kept in the group-3 table with a "Qualifies" note.
+Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]

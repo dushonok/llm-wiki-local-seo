@@ -64,7 +64,7 @@ No GBP yet, but a possible basis for one. Ask the question in the first message.
 
 | Business | List | Score | Question |
 |---|---|---|---|
-| Chocolat comme ça | Food | 65 | Who does local deliveries? (Pickup at partner store Multi-CAUS doesn't count) |
+| Chocolat comme ça | Food | 65 | **Qualifies (2026-12-05):** the person at the stall said they do their own deliveries, so they're eligible for a **service-area GBP** (address hidden; service areas such as Verdun, LaSalle, Ville-Émard, which its site names). Pickup at partner store Multi-CAUS still can't be its address. Offer: GBP creation + website. Decision-maker for marketing: his wife |
 | Stirjoy | Food | 55 | Own delivery, or courier only? |
 | Chocolat Dicitte | Food | 54 | Any shop or studio customers can visit? |
 | Dums Coffee | Food | 47 | Site has a map link; is there a café? |
@@ -129,6 +129,7 @@ Append one row per contact; don't overwrite earlier rows.
 | Date | Business | Group | What happened | Next step |
 |---|---|---|---|---|
 | 2026-12-05 | Mauve bonbon | 3 | Christmas market: gave the user's card to the seller at the stall (not the owner). Seller was positive and said she sent the card on to the owner. Eligibility question (curbside pickup location) not asked yet. | Wait 2–3 days for the owner; if no contact, follow up by email/Instagram mentioning the market stall and the seller, and ask where the curbside pickup is. |
+| 2026-12-05 | Chocolat comme ça | 3 | Christmas market: pitched in person. The man at the stall confirmed they do their own deliveries (→ eligible for a service-area GBP). He'll pass the offer to his wife, who handles their marketing. | Get the wife's name/email if possible; if no contact in 2–3 days, follow up by email offering GBP creation (service-area) + website, mentioning the market conversation. |
 
 ## How to use it
 
