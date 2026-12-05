@@ -3,7 +3,8 @@ type: client-profile
 client: montreal-makers-pro-bono
 status: active
 updated: 2026-12-05
-sources: []
+sources:
+  - raw/clients/montreal-makers-pro-bono/montreal-gift-shop-business-card-2026-12-05.jpg
 ---
 
 # Montréal makers — pro bono local SEO outreach list (Dec 2026)
@@ -71,7 +72,7 @@ No GBP yet, but a possible basis for one. Ask the question in the first message.
 | Mielbrut | Food | 47 | Is the Lachine pickup point a fixed place customers come to? |
 | Mauve bonbon | Food | 42 | Where is the curbside pickup? (Deliveries go by courier) |
 | Mylbois | Craft | 57 | Any studio visits? |
-| Montreal Gift Shop | Craft | 47 | Is there a physical store? **Answered 2026-12-05: yes, a physical location** (address not recorded) → likely eligible for a storefront GBP if it has permanent signage and receives customers. Owner: **Shayne**; she also runs a print shop. No capacity to grow either business right now |
+| Montreal Gift Shop | Craft | 47 | Is there a physical store? **Answered 2026-12-05: yes, a physical location** (address not recorded) → likely eligible for a storefront GBP if it has permanent signage and receives customers. Owner: **Shaune Thompson** (spelling per her business card; earlier noted as "Shayne"); she also runs a print shop. No capacity to grow either business right now. **Card (2026-12-05):** 4710 St-Ambroise, Unit 168, Montréal QC H4C 2C7 · 514.941.3855 · hello@montrealgiftshop.com · montrealgiftshop.com · est. 2022 · "Gifts · Cadeaux · Souvenirs". Unit in a multi-unit building: check for permanent signage and walk-in hours before a GBP |
 | Jason Wasserman | Artists | 55 | Paints murals on site, but mostly through the En Masse collective |
 | The Cursed Raven | Artists | 48 | Do customers visit the Granby address? Is there signage? |
 
@@ -136,6 +137,7 @@ Append one row per contact; don't overwrite earlier rows.
 | 2026-12-05 | Retro-Spection | 2 | Christmas market: pitched in person. Contact's name possibly Amélie (user unsure). Lukewarm: not sure she's interested, but promised to consider it. Eligibility questions (signage at home, customers by appointment, own delivery) not reported. | Follow up in about a week by email/Instagram; confirm her name; lead with website work and ask the eligibility questions before any GBP work. |
 | 2026-12-05 | Montreal Gift Shop | 3 | Christmas market: pitched the owner (woman-owned). Honest answer: she can't grow the business right now because her print shop keeps her very busy. Confirmed a physical location. **Status: not now (capacity).** | User wants to visit the store at some point (note address, signage, hours). Revisit later; the print shop could also be a prospect. |
 | 2026-12-05 | Montreal Gift Shop (+ print shop) | 3 | Owner's name: Shayne. Not interested in growing the print shop either for now: she needs to hire help first. Very responsive and open. **Status: warm, not now (capacity).** | Keep in touch; revisit once she has hired help (ask about that when visiting the store). |
+| 2026-12-05 | Montreal Gift Shop | 3 | User received Shaune Thompson's business card (saved to `raw/clients/montreal-makers-pro-bono/montreal-gift-shop-business-card-2026-12-05.jpg`): name spelled Shaune, store at 4710 St-Ambroise, Unit 168, Montréal H4C 2C7. | When visiting, check signage at Unit 168 and whether customers can walk in during set hours, and whether this unit is the gift shop, the print shop, or both. |
 
 ## How to use it
 

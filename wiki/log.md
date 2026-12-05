@@ -1369,3 +1369,7 @@ Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
 ## [2026-12-05] query | Montreal Gift Shop — owner Shayne; print shop not a lead for now | agent: Claude
 User added: the owner is Shayne; she isn't looking to grow her print shop either until she hires help; very responsive and open. Row and Outreach log updated in [[clients/montreal-makers-pro-bono/outreach-list.md]]; status warm, not now (capacity).
 Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
+
+## [2026-12-05] ingest | Montreal Gift Shop business card | agent: Claude
+User shared a photo of Montreal Gift Shop's business card; saved to `raw/clients/montreal-makers-pro-bono/montreal-gift-shop-business-card-2026-12-05.jpg` (first file in that raw folder). Card: Shaune Thompson; hello@montrealgiftshop.com; 4710 St-Ambroise, Unit 168, Montréal QC H4C 2C7; 514.941.3855; montrealgiftshop.com; est. 2022; "Gifts · Cadeaux · Souvenirs". Corrected the owner's name from "Shayne" (earlier log entry, left as written) to Shaune per the card. Address is a unit in a multi-unit building, so GBP eligibility depends on signage and walk-in hours at Unit 168 (Google's address rules in [[framework/gbp-creation-strategy.md#who-can-have-a-profile]]). Updated the row, Outreach log and `sources` of [[clients/montreal-makers-pro-bono/outreach-list.md]].
+Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
