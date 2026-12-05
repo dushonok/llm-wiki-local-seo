@@ -30,7 +30,7 @@ They already have a GBP and qualify for one.
 | Le Port de l'Inde | Food | 48 | Good GBP, weak site |
 | Rose Céramique | Craft | 38 | Shared profile "Studio Bloom (Bloom Club & Rose Céramique)", 5555 Av. de Gaspé Local 207; the combined name breaks Google's naming rules (see log 2026-12-05). Ask who runs Studio Bloom, whether Bloom Club is separate, and what the signage says |
 | Creations Li | Craft | 30 | 9 reviews; site H1 is only the logo; studio visits by appointment |
-| Cookine | Food | 28 | GBP shows a street address, 4551 Rue de Rouen, Montréal H1V 0C2, noted "pickup only", 58 reviews (earlier session's data). Eligibility never actually checked: user asked 2026-12-05 whether there is a store. Ask: is Rue de Rouen your own place with a sign, open to all customers for pickup, or a shared kitchen? |
+| Cookine | Food | 28 | GBP shows a street address, 4551 Rue de Rouen, Montréal H1V 0C2, noted "pickup only", 58 reviews (earlier session's data). Eligibility never actually checked: user asked 2026-12-05 whether there is a store. Ask: is Rue de Rouen your own place with a sign, open to all customers for pickup, or a shared kitchen? **GBP unconfirmed (2026-12-05):** user couldn't find it on Google Maps; the data came from the DataForSEO Business Listings database (updated 2026-07 to 2026-12), which may be stale. If no live profile exists, Cookine belongs in group 3 (GBP creation if eligible), not group 1. |
 | Heart of (stained) glass | Craft | 27 | Site still says "French site under construction" |
 | Bayard Royal | Food | 25 | GBP is in Laval; the site never names Laval |
 | Allo Simonne | Food | 22 | Postal code differs by source (H2G 2H3 vs H2G 2H4) |
