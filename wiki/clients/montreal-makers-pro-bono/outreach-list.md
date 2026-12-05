@@ -122,6 +122,14 @@ Written 2026-12-05 for the Christmas market. Adapted from the French call skelet
 
 **Right after each stall, note:** name, answers to the eligibility questions (signage, customer visits, own delivery), email, interest level → send to the agent to update this page.
 
+## Outreach log
+
+Append one row per contact; don't overwrite earlier rows.
+
+| Date | Business | Group | What happened | Next step |
+|---|---|---|---|---|
+| 2026-12-05 | Mauve bonbon | 3 | Christmas market: gave the user's card to the seller at the stall (not the owner). Seller was positive and said she sent the card on to the owner. Eligibility question (curbside pickup location) not asked yet. | Wait 2–3 days for the owner; if no contact, follow up by email/Instagram mentioning the market stall and the seller, and ask where the curbside pickup is. |
+
 ## How to use it
 
 - **Group 1:** offer the full package (GBP + website) right away.
