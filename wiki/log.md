@@ -1341,3 +1341,7 @@ Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
 ## [2026-12-05] query | Ye's Jerky website recorded | agent: Claude
 User asked about the dried-meat business they liked at the market: Ye's Jerky (food, group 4, score 57, no GBP found). Its domain wasn't recorded anywhere reachable; user supplied it: https://yesjerky.ca/fr. Added to its entry in [[clients/montreal-makers-pro-bono/outreach-list.md]]. Site not re-checked (this session's network allows only support.google.com).
 Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
+
+## [2026-12-05] query | Ye's Jerky — local ranking outlook; marked "outreach later" | agent: Claude
+User asked how realistic it is to rank Ye's Jerky locally. Answer in chat: map pack unlikely (no GBP, likely not eligible; proximity is a top factor per [[framework/local-seo-playbook-maverick.md]]; many mobile searchers stop at the map pack per [[framework/microsite-qa-reference.md]]); local search demand for jerky is our unverified guess (no keyword data in this session). Realistic offer: website basics, "where to buy" page for stockists, GBP only if they offer pickup/own delivery. User then asked to mark it as outreach later: added an Outreach log row and an "outreach later" tag on its entry in [[clients/montreal-makers-pro-bono/outreach-list.md]]. Group (4) and score (57) unchanged.
+Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]

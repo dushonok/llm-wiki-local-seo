@@ -79,7 +79,7 @@ No GBP yet, but a possible basis for one. Ask the question in the first message.
 
 They sell by shipping, through retailers or at markets, and don't qualify for a GBP on current evidence.
 
-- **Food:** MTL Preserves (66), Biscuiterie Milarôm (60), Mese Goods (60), Ye's Jerky (57; [yesjerky.ca](https://yesjerky.ca/fr)), Kayanou Québec (57), Chocolats Chauds SÜK (55), Thés du Nord (43)
+- **Food:** MTL Preserves (66), Biscuiterie Milarôm (60), Mese Goods (60), Ye's Jerky (57; [yesjerky.ca](https://yesjerky.ca/fr); **outreach later**), Kayanou Québec (57), Chocolats Chauds SÜK (55), Thés du Nord (43)
 - **Artists:** Photographie Mark Quinsey Photography (67), Cathy Faucher illustration (65), Its Funny Howww (63), Ivna Lins (58), Paper and Rice Co. (47), Veni Etiam Photographie (47)
 - **Craft:** Banfill Ceramics (73), mrs. gaumont (73), MR Poterie (70), Oli+Mimi (70), Dark Capucine (68), Atelier Mugd (67), OOAK by Sarah (66), Edit Shoppe (65), Wild Pitch Designs (55), Eggnog Shop (50), FunSci Books (49), Brodé Serré (30)
 
@@ -130,6 +130,7 @@ Append one row per contact; don't overwrite earlier rows.
 |---|---|---|---|---|
 | 2026-12-05 | Mauve bonbon | 3 | Christmas market: gave the user's card to the seller at the stall (not the owner). Seller was positive and said she sent the card on to the owner. Eligibility question (curbside pickup location) not asked yet. | Wait 2–3 days for the owner; if no contact, follow up by email/Instagram mentioning the market stall and the seller, and ask where the curbside pickup is. |
 | 2026-12-05 | Chocolat comme ça | 3 | Christmas market: pitched in person. The man at the stall confirmed they do their own deliveries (→ eligible for a service-area GBP). He'll pass the offer to his wife, who handles their marketing. | Get the wife's name/email if possible; if no contact in 2–3 days, follow up by email offering GBP creation (service-area) + website, mentioning the market conversation. |
+| 2026-12-05 | Ye's Jerky | 4 | Not pitched. User liked them at the Christmas market; website recorded (yesjerky.ca). Local ranking judged hard: no GBP and likely not eligible, product mostly bought online/in stores. **Status: outreach later.** | Pitch later with a website + "where to buy" angle, not map rankings; ask whether they offer pickup or deliver themselves (GBP eligibility). |
 
 ## How to use it
 
