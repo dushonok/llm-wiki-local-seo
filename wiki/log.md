@@ -1389,3 +1389,7 @@ Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
 ## [2026-12-06] query | Coton corail — owner open, enthusiastic; decides in January 2027 | agent: Claude
 User pitched the owner in person. Response: open and fairly enthusiastic; she will decide in January 2027. Row in group 2 and an Outreach log row updated in [[clients/montreal-makers-pro-bono/outreach-list.md]]; group (2) and score (27) unchanged. Personal circumstances the user mentioned are deliberately not recorded here.
 Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
+
+## [2026-12-06] query | MTLA Studio — pitched one of two owners (name to confirm); enthusiastic | agent: Claude
+User pitched one of MTLA Studio's two owners, noted as "Jolene" (unconfirmed). Response: very enthusiastic; they struggle with SEO and will probably reach out. Row (group 1, score 18) and an Outreach log row updated in [[clients/montreal-makers-pro-bono/outreach-list.md]]. Follow-up planned if no contact after about a week.
+Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]

@@ -40,7 +40,7 @@ They already have a GBP and qualify for one.
 | La ferme du loup | Food | 22 | |
 | Les Sauces Piquantes MTHELL | Food | 22 | Only 3 photos |
 | Vases Vivants | Craft | 22 | |
-| MTLA Studio | Artists | 18 | Service-area profile, no reviews; murals at client sites |
+| MTLA Studio | Artists | 18 | Service-area profile, no reviews; murals at client sites. **Pitched 2026-12-06 to one of two owners (name noted as "Jolene", unconfirmed): enthusiastic; they struggle with SEO and will probably reach out.** |
 | Taille & Retailles | Craft | 18 | Light site work |
 | Les Ah! de Line | Food | 15 | Light site work |
 | La pincée | Food | 15 | Light site work |
@@ -142,6 +142,7 @@ Append one row per contact; don't overwrite earlier rows.
 | 2026-12-06 | Fermette des Herbes Chouettes | 1 | Successful pitch: talked to Laura (co-owner). She plans SEO work in the winter and expansion, was very happy, and said she will reach out herself. Business card saved to `raw/clients/montreal-makers-pro-bono/fermette-des-herbes-chouettes-business-card-2026-12-06.jpg`. | Wait about a week. If she hasn't written, send a short follow-up mentioning the market, the expansion plans and the winter timing. Check the address and the pickup/farm-visit facts before any Google profile work (the card shows Lachute, not Montréal). |
 | 2026-12-06 | BiBzBap granola | 5 | First market for the brand. Talked to the owner, Elodie: everything is made in Montréal. Pitched the simple website + "where to buy" idea; she said she'll think about it. Not yet asked about selling locations or whether customers can visit. | Follow up in about a week if no reply. Ask where they'll sell after the market and whether they have a website or only Instagram. |
 | 2026-12-06 | Coton corail | 2 | Pitched the owner in person. Open to it and fairly enthusiastic. She'll decide in January 2027. | Revisit in January 2027. Ask whether customers can visit the workshop or whether she delivers herself (GBP eligibility), and raise the profile's missing address at that point. |
+| 2026-12-06 | MTLA Studio | 1 | Pitched one of the two owners (name noted as "Jolene", to confirm). Very enthusiastic; said the team struggles with SEO and would probably reach out. The user noted that "probably" is not a firm commitment. | Confirm the owner's name. Wait about a week; if no contact, follow up by email or Instagram, leading with the SEO struggle and the reviews question. |
 
 ## How to use it
 
