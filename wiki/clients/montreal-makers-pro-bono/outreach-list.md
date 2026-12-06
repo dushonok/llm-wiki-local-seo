@@ -5,6 +5,7 @@ status: active
 updated: 2026-12-05
 sources:
   - raw/clients/montreal-makers-pro-bono/montreal-gift-shop-business-card-2026-12-05.jpg
+  - raw/clients/montreal-makers-pro-bono/fermette-des-herbes-chouettes-business-card-2026-12-06.jpg
 ---
 
 # Montréal makers — pro bono local SEO outreach list (Dec 2026)
@@ -27,7 +28,7 @@ They already have a GBP and qualify for one.
 
 | Business | List | Score | Notes |
 |---|---|---|---|
-| Fermette des Herbes Chouettes | Food | 55 | GBP links to myshopify.com, 0 reviews; farm is seasonal |
+| Fermette des Herbes Chouettes | Food | 55 | GBP links to myshopify.com, 0 reviews; farm is seasonal **Pitched 2026-12-06: very positive.** Co-owners Laura-Anne Montpetit and Urhiel Madran-Cyr; address on card: 408A rue Principale, Lachute (J8H 1Y2). Website herbeschouettes.com / .ca (card). Laura plans SEO work in winter and expansion; she said she will reach out. |
 | Le Port de l'Inde | Food | 48 | Good GBP, weak site |
 | Rose Céramique | Craft | 38 | Shared profile "Studio Bloom (Bloom Club & Rose Céramique)", 5555 Av. de Gaspé Local 207; the combined name breaks Google's naming rules (see log 2026-12-05). Ask who runs Studio Bloom, whether Bloom Club is separate, and what the signage says. **Own GBP inside Studio Bloom (2026-12-05):** possible if Rose Céramique operates independently and has its own permanent signage, receives customers there and is staffed by her (Google's multi-brand + co-working rules); name "Rose Céramique" only (no "chez Studio Bloom"), her own category/phone/website, no hours if classes/appointment-only; the shared profile must then drop her name. Without signage she can't switch to a service-area profile (she doesn't travel to customers). **Same owner (verified by user 2026-12-05):** Rose Céramique and Studio Bloom belong to the same owner, so they're brands of one business at one location, not independent businesses: recommend **one profile**, renamed to the single name on the studio's signage, with the category matching the core activity; mention the other brand in the description. A second profile at Local 207 is not recommended |
 | Creations Li | Craft | 30 | 9 reviews; site H1 is only the logo; studio visits by appointment |
@@ -138,6 +139,7 @@ Append one row per contact; don't overwrite earlier rows.
 | 2026-12-05 | Montreal Gift Shop | 3 | Christmas market: pitched the owner (woman-owned). Honest answer: she can't grow the business right now because her print shop keeps her very busy. Confirmed a physical location. **Status: not now (capacity).** | User wants to visit the store at some point (note address, signage, hours). Revisit later; the print shop could also be a prospect. |
 | 2026-12-05 | Montreal Gift Shop (+ print shop) | 3 | Owner's name: Shayne. Not interested in growing the print shop either for now: she needs to hire help first. Very responsive and open. **Status: warm, not now (capacity).** | Keep in touch; revisit once she has hired help (ask about that when visiting the store). |
 | 2026-12-05 | Montreal Gift Shop | 3 | User received Shaune Thompson's business card (saved to `raw/clients/montreal-makers-pro-bono/montreal-gift-shop-business-card-2026-12-05.jpg`): name spelled Shaune, store at 4710 St-Ambroise, Unit 168, Montréal H4C 2C7. | When visiting, check signage at Unit 168 and whether customers can walk in during set hours, and whether this unit is the gift shop, the print shop, or both. |
+| 2026-12-06 | Fermette des Herbes Chouettes | 1 | Successful pitch: talked to Laura (co-owner). She plans SEO work in the winter and expansion, was very happy, and said she will reach out herself. Business card saved to `raw/clients/montreal-makers-pro-bono/fermette-des-herbes-chouettes-business-card-2026-12-06.jpg`. | Wait about a week. If she hasn't written, send a short follow-up mentioning the market, the expansion plans and the winter timing. Check the address and the pickup/farm-visit facts before any Google profile work (the card shows Lachute, not Montréal). |
 
 ## How to use it
 
