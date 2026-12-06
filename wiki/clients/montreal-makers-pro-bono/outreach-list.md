@@ -89,7 +89,7 @@ They sell by shipping, through retailers or at markets, and don't qualify for a 
 
 Nothing to optimize yet; a GBP is only possible if they meet customers in person.
 
-- **Food:** BiBzBap granola, Maison Maamoul, Produits Senoze (Instagram)
+- **Food:** BiBzBap granola (pitched 2026-12-06, owner Elodie, will think; see Outreach log), Maison Maamoul, Produits Senoze (Instagram)
 - **Artists:** Anna Frangipani, Bookish By Andy, el buen rub, Ian MacLeod Art, Marylène Roy art et illustration (Etsy); The Mystic Leo (Linktree)
 - **Craft:** Aubergine Savons et Chandelles (marketplace page); Casa & Artz, Miya Candles, Pink Clémentine, Merlaumtl (Etsy); Knotty Plants, Knot Bad Knits (Instagram); Cosmos crochet QC (Linktree)
 
@@ -140,6 +140,7 @@ Append one row per contact; don't overwrite earlier rows.
 | 2026-12-05 | Montreal Gift Shop (+ print shop) | 3 | Owner's name: Shayne. Not interested in growing the print shop either for now: she needs to hire help first. Very responsive and open. **Status: warm, not now (capacity).** | Keep in touch; revisit once she has hired help (ask about that when visiting the store). |
 | 2026-12-05 | Montreal Gift Shop | 3 | User received Shaune Thompson's business card (saved to `raw/clients/montreal-makers-pro-bono/montreal-gift-shop-business-card-2026-12-05.jpg`): name spelled Shaune, store at 4710 St-Ambroise, Unit 168, Montréal H4C 2C7. | When visiting, check signage at Unit 168 and whether customers can walk in during set hours, and whether this unit is the gift shop, the print shop, or both. |
 | 2026-12-06 | Fermette des Herbes Chouettes | 1 | Successful pitch: talked to Laura (co-owner). She plans SEO work in the winter and expansion, was very happy, and said she will reach out herself. Business card saved to `raw/clients/montreal-makers-pro-bono/fermette-des-herbes-chouettes-business-card-2026-12-06.jpg`. | Wait about a week. If she hasn't written, send a short follow-up mentioning the market, the expansion plans and the winter timing. Check the address and the pickup/farm-visit facts before any Google profile work (the card shows Lachute, not Montréal). |
+| 2026-12-06 | BiBzBap granola | 5 | First market for the brand. Talked to the owner, Elodie: everything is made in Montréal. Pitched the simple website + "where to buy" idea; she said she'll think about it. Not yet asked about selling locations or whether customers can visit. | Follow up in about a week if no reply. Ask where they'll sell after the market and whether they have a website or only Instagram. |
 
 ## How to use it
 

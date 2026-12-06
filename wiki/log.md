@@ -1381,3 +1381,7 @@ Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
 ## [2026-12-06] query | BiBzBap granola — first market, owner Elodie, will think about it | agent: Claude
 User talked to the owner at her first market: all products made in Montréal. Pitched the benefit-first idea (a simple website with "made in Montréal" and a "where to buy" page). Owner: Elodie. Response: will think about it. Not yet asked where they'll sell or whether customers can visit (needed for GBP eligibility). Row and Outreach log updated in [[clients/montreal-makers-pro-bono/outreach-list.md]]; group (5) and score (75) unchanged.
 Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
+
+## [2026-12-06] query | Correction to the BiBzBap entry above | agent: Claude
+The entry above says the outreach row was updated. That was wrong: the update script failed (BiBzBap is a bullet in group 5, not a table row), so the page wasn't changed when the log was written. Now corrected: an Outreach log row was added and the group 5 bullet notes the pitch. Group (5) and score (75) unchanged.
+Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
