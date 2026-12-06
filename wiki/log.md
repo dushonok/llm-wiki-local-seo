@@ -1385,3 +1385,7 @@ Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
 ## [2026-12-06] query | Correction to the BiBzBap entry above | agent: Claude
 The entry above says the outreach row was updated. That was wrong: the update script failed (BiBzBap is a bullet in group 5, not a table row), so the page wasn't changed when the log was written. Now corrected: an Outreach log row was added and the group 5 bullet notes the pitch. Group (5) and score (75) unchanged.
 Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]
+
+## [2026-12-06] query | Coton corail — owner open, enthusiastic; decides in January 2027 | agent: Claude
+User pitched the owner in person. Response: open and fairly enthusiastic; she will decide in January 2027. Row in group 2 and an Outreach log row updated in [[clients/montreal-makers-pro-bono/outreach-list.md]]; group (2) and score (27) unchanged. Personal circumstances the user mentioned are deliberately not recorded here.
+Pages touched: [[clients/montreal-makers-pro-bono/outreach-list.md]], [[log.md]]

@@ -57,7 +57,7 @@ They have a GBP, but nothing shows customers visiting or the business delivering
 | Retro-Spection | Craft | 35 | Has a service-area GBP (address hidden); shares an identical pin with BlooCreations. User (2026-12-05): sometimes holds events at their home location. Occasional events alone don't fit either type: a service-area profile needs them to visit or deliver to customers; showing the address needs permanent signage and customers received there (by appointment is OK, then no hours). Ask: signage at home? customers by appointment? own local delivery? |
 | Ambre Studio | Craft | 33 | Empty profile, pin at a default point in Nunavut; where are its candle workshops held? |
 | SoulCurryArt | Artists | 27 | Shows a residential address |
-| Coton corail | Craft | 27 | Online and retailers only; no location on the profile |
+| Coton corail | Craft | 27 | Online and retailers only; no location on the profile. **Pitched 2026-12-06: owner open and enthusiastic; will decide in January 2027.** |
 | Inspiration gourmande | Food | 22 | Service-area profile; does it deliver or travel to customers? |
 
 ## 3. Website now; GBP creation only if they qualify (10)
@@ -141,6 +141,7 @@ Append one row per contact; don't overwrite earlier rows.
 | 2026-12-05 | Montreal Gift Shop | 3 | User received Shaune Thompson's business card (saved to `raw/clients/montreal-makers-pro-bono/montreal-gift-shop-business-card-2026-12-05.jpg`): name spelled Shaune, store at 4710 St-Ambroise, Unit 168, Montréal H4C 2C7. | When visiting, check signage at Unit 168 and whether customers can walk in during set hours, and whether this unit is the gift shop, the print shop, or both. |
 | 2026-12-06 | Fermette des Herbes Chouettes | 1 | Successful pitch: talked to Laura (co-owner). She plans SEO work in the winter and expansion, was very happy, and said she will reach out herself. Business card saved to `raw/clients/montreal-makers-pro-bono/fermette-des-herbes-chouettes-business-card-2026-12-06.jpg`. | Wait about a week. If she hasn't written, send a short follow-up mentioning the market, the expansion plans and the winter timing. Check the address and the pickup/farm-visit facts before any Google profile work (the card shows Lachute, not Montréal). |
 | 2026-12-06 | BiBzBap granola | 5 | First market for the brand. Talked to the owner, Elodie: everything is made in Montréal. Pitched the simple website + "where to buy" idea; she said she'll think about it. Not yet asked about selling locations or whether customers can visit. | Follow up in about a week if no reply. Ask where they'll sell after the market and whether they have a website or only Instagram. |
+| 2026-12-06 | Coton corail | 2 | Pitched the owner in person. Open to it and fairly enthusiastic. She'll decide in January 2027. | Revisit in January 2027. Ask whether customers can visit the workshop or whether she delivers herself (GBP eligibility), and raise the profile's missing address at that point. |
 
 ## How to use it
 
